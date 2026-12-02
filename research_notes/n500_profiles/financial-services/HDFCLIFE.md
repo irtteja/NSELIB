@@ -1,7 +1,7 @@
 # HDFC Life Insurance Company Ltd. (HDFCLIFE)
 *Financial Services · Nifty 50 · Mcap ₹130,258 cr · 1Y -21.6% · P/E 62.4 · P/B n/a (Screener: ~6.6x book) · ROE n/a (Screener: 11.3%) · as of 30 Nov 2026*
 
-**In one line:** A top-three private life insurer whose growth is recovering (Q2 APE +13%, VNB +15%) with HDFC Bank's channel returning, but whose stock has de-rated sharply as FIIs exit and an IRDAI distribution-cost consultation hangs over the sector.
+**In one line:** A leading private life insurer whose growth is recovering (Q2 APE +13%, VNB +15%) with HDFC Bank's channel returning, but whose stock has de-rated sharply as FIIs exit and an IRDAI distribution-cost consultation hangs over the sector.
 
 ## Business
 HDFC Life writes individual and group life, pension, annuity and protection business. HDFC Bank is promoter (50.53% as of Sep 2026). H1 FY27 individual APE mix (per management): ULIP 45%, non-par savings 22%, participating 13%, annuity 12%, retail protection 8%. Distribution spans HDFC Bank, other banks (new tie-up with J&K Bank announced in Q2), non-bank corporate alliances and a growing proprietary agency. Individual WRP market share was 16.2% in Q2 FY27. Subsidiaries include a pension fund manager (AUM ₹1.8 lakh crore, +28% YoY) and a GIFT City entity.

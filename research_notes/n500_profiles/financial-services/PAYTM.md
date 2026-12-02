@@ -1,7 +1,7 @@
 # One 97 Communications Ltd. (PAYTM)
 *Financial Services · Midcap 150 · Mcap ₹117,972 cr · 1Y +39.2% · P/E 131.2 · P/B 9.1 · ROE 4.8% · as of 30 Nov 2026*
 
-**In one line:** Paytm is now consistently profitable: Q2 FY27 revenue grew 28% and EBITDA margin was about 10%. UPI MDR on large merchants is a new upside lever, worth roughly 2.5 bp on payment margins, but at more than 130x trailing earnings the valuation already assumes this execution.
+**In one line:** Paytm is now consistently profitable: Q2 FY27 revenue grew 28% and operating margin (Screener) was about 10%. UPI MDR on large merchants is a new upside lever, worth roughly 2.5 bp on payment margins, but at more than 130x trailing earnings the valuation already assumes this execution.
 
 ## Business
 Paytm runs a payments-led ecosystem for consumers and merchants. Payments acquire users and merchants through QR, Soundbox, POS and the payment gateway. That base is then monetised through:
