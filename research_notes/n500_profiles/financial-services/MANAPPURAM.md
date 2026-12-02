@@ -28,7 +28,7 @@ FY25–FY26 were hit by heavy Asirvad microfinance credit costs (expenses ₹4,5
 
 ## Balance sheet & quality
 - **Leverage:** borrowings rose to ₹66,007 cr (Sep-26) from ₹36,077 cr (Mar-25) to fund growth. Net worth is ₹17,289 cr after the Bain equity infusion (equity capital 169→188), so debt/equity is about 3.8x (inference), up from about 2.9x.
-- **Cash flow:** CFO was −₹20,238 cr in FY26 because of loan growth. ROE (Screener) fell to 10% in FY26 from 21% in FY25 and is recovering.
+- **Cash flow:** CFO was −₹20,238 cr in FY26 because of loan growth. ROE (Screener) fell to 7% in FY26 and 10% in FY25 from 21% in FY24, and is recovering.
 - **Asset quality:** gold Stage 3 is about 1% per the chairman. Stage 2 is guided at single-digit % of AUM; this is the metric to watch after peer Muthoot's Stage 2 spike under the new RBI gold-loan rules.
 - **Non-gold drag:** vehicle-finance and MSME books carry high NPAs (16.9% and 6.4%).
 

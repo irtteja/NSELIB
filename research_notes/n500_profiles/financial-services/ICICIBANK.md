@@ -21,7 +21,7 @@ Standalone Q2 FY27 key ratios: NIM 4.18%, GNPA 1.20%, NNPA 0.30%, CASA 36.1%, CA
 **Q2 FY27 vs Q2 FY26 (consolidated):** interest earned ₹55,992 cr, +16.2%. NII (computed) +15.9%. Net profit ₹17,389 cr, +21.4%. **Standalone** (management): NII ₹25,339 cr (+17.7%), fee income +20.1%, core operating profit +21.8%, PAT ₹14,843 cr (+20.1%). NIM fell 18 bps QoQ from 4.36%, or 10 bps excluding a Q1 tax-refund benefit.
 
 ## Balance sheet & quality
-- Deposits were ₹20.9 lakh cr in Sep 2026, up 27.1% YoY. About $18 bn came from gross FCNR(B) under the RBI swap window, and deposits grew about 17% excluding FCNR. Borrowings rose to ₹2.96 lakh cr from ₹2.20 lakh cr in Mar 2026.
+- Deposits were ₹20.9 lakh cr in Sep 2026 (consolidated; standalone ₹20.5 lakh cr, up 27.1% YoY). About $18 bn came from gross FCNR(B) under the RBI swap window, and deposits grew about 17% excluding FCNR. Borrowings rose to ₹2.96 lakh cr from ₹2.20 lakh cr in Mar 2026.
 - Loans grew 30% YoY and 12.3% QoQ. Domestic corporate grew 30.6%, business banking 33.8% and jewel loans 79.4%. Credit cards fell 9.7%.
 - Gross NPA additions were ₹4,833 cr against recoveries and upgrades of ₹3,620 cr. PCR was 75%. Provisions were ₹851 cr, about 0.2% of average advances. Contingency buffer is ₹13,100 cr.
 - ROE rose from 15% (FY22) to 19% (FY24), then 18% in FY25 and 16% in FY26 (Screener, consolidated). Standalone Q2 ROE was 16.6%.

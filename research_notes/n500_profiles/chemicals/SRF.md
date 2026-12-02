@@ -40,7 +40,7 @@ CB contributed 64.7% of operational EBIT in Q2, down from 74.0% a year earlier. 
 - **Leverage:** borrowings were ₹5,375 cr (Sep-26) against net worth of about ₹15,300 cr. Debt/equity is about 0.35x (inference).
 - **Capex:** heavy. CWIP rose to ₹2,122 cr.
 - **Cash conversion:** CFO of ₹2,554 cr in FY26 vs PAT of ₹1,835 cr, with CFO/EBITDA at 90%. FCF was ₹747 cr.
-- **ROCE:** fell to 12% in FY26 from 24% in FY23, as large capex has yet to earn full returns.
+- **ROCE:** fell to 15% in FY26 from 24% in FY22, as large capex has yet to earn full returns.
 - **Working capital days:** negative (–12).
 - **Other income:** negligible (₹26 cr TTM).
 
@@ -65,7 +65,7 @@ The earnings call was held on 22 Oct 2026, and the BSE filing of 28 Oct links th
 
 ## Valuation
 - P/E is 33.2 and P/B 7.0.
-- That is cheaper than fluorine peers Navin Fluorine (58.9x) and Gujarat Fluorochemicals (79.1x), though SRF's ROCE (12%) is lower and it is more diversified.
+- That is cheaper than fluorine peers Navin Fluorine (58.9x) and Gujarat Fluorochemicals (79.1x), though SRF's ROCE (15%) is lower and it is more diversified.
 - A 5Y median P/E is not shown in the source.
 
 ## Recent filings & events (Aug–Nov 2026)

@@ -35,7 +35,7 @@
 - **Leverage:** borrowings were ₹5,083 cr (Sep-26) vs reserves of ₹4,020 cr. Debt/equity is about 1.25x (inference), mostly from the Aquapharm acquisition in FY24.
 - **Interest:** about ₹400 cr a year, consuming about 35% of EBITDA.
 - **Cash conversion:** strong in FY26. CFO was ₹1,576 cr vs PAT of ₹198 cr, helped by negative working capital (–40 days), and FCF was ₹851 cr. Debt fell by about ₹580 cr in FY26.
-- **ROCE:** 12% in FY26, down from 25% in FY20.
+- **ROCE:** 8% in FY26, down from 25% in FY19.
 
 ## Q2 FY27 concall takeaways (transcript filed 6 Nov 2026)
 - **Volumes:** carbon-black volumes faced a "volume headwind." Customers adopted a "wait-and-watch approach" on expected price softening. Freight costs rose sharply on vessel shortages and longer routes.

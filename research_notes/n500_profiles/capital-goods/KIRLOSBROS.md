@@ -36,7 +36,7 @@
   - consolidated order intake ₹2,047 cr (+68% YoY);
   - domestic order book ₹2,926 cr (+29%, excluding small pumps);
   - overseas order book ₹1,701 cr (+32%).
-- **UK drag:** about 0% H1 profit in the UK, on fewer high-margin service contracts, about 8% material inflation, a lower-margin oil and gas mix and wage costs. A partial recovery is expected, but not back to FY25's about 12%.
+- **UK drag:** about 0% H1 profit in the UK (an analyst's figure, which management did not dispute), on fewer high-margin service contracts, about 8% material inflation, a lower-margin oil and gas mix and wage costs. A partial recovery is expected, but not back to FY25's about 12% (the analyst's figure).
 - **Costs:** copper, gunmetal and steel inflation has been "passed on to a large extent" (the company says it is the price leader), with moderation expected over the next few quarters.
 - **Demand:** SPP USA is seeing traction in data centres, fire and HVAC. Droughts could lift standard-pump demand over time. On 20 Nov the company and KEPL announced orders for Nigeria's Dangote refinery, with KBL's share below the materiality threshold.
 

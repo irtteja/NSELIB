@@ -35,7 +35,7 @@ Screener shows no consolidated FY22–FY23; FY21 is standalone.
 - **Working capital:** 119 days in FY26 (from 210), with inventory at 350 days and debtors at 103 days.
 - **Other income:** meaningful. ₹21 cr in Q2 (about 29% of PBT) and ₹46 cr TTM.
 - **Dividends:** none paid recently.
-- **ROCE:** 50% in FY26, though the capital base is small.
+- **ROCE:** 34% in FY26 (17% in FY25), though the capital base is small.
 
 ## Q2 FY27 results commentary (no earnings call)
 No earnings-call transcript was filed for Q2 FY27. These points come from the 11 Nov 2026 press release and investor presentation:

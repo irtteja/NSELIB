@@ -28,7 +28,7 @@ The order book was ₹16,443 cr on 30 Sep 2026 (investor presentation).
 - Other income of ₹251 cr was 63% of PBT in the quarter.
 
 ## Balance sheet & quality
-- **Debt and cash:** borrowings rose to ₹811 cr in Sep 2026, against ₹1 cr in FY24, probably reflecting CDPLC (inference). Reserves were ₹10,257 cr. The company holds a large cash pile from customer advances: working capital days were -187 in FY26, against -645 in FY23.
+- **Debt and cash:** borrowings rose to ₹811 cr in Sep 2026, against ₹1 cr in FY24, probably reflecting CDPLC (inference). Reserves were ₹10,257 cr. The company holds a large cash pile from customer advances: working capital days were -187 in FY26, against -645 in FY22.
 - **Cash flow:** CFO swung to -₹2,654 cr in FY26 from +₹2,102 cr in FY25 as advances unwound with the shrinking order book (inference).
 - **Returns:** ROCE was 21% (FY22), 33%, 44% (FY24), 43% and 36% (FY26).
 - **Other income:** ₹1,089 cr TTM, about 36% of PBT. This is high dependence.

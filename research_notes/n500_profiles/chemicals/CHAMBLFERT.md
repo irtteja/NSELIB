@@ -32,7 +32,7 @@ Chambal also holds a stake in the IMACID phosphoric-acid JV in Morocco, which re
 - **Rating:** CRISIL reaffirmed ratings on enhanced bank lines (₹2,000 cr+).
 - **Subsidy receivables:** ₹4,157 cr at Sep-26 out of ₹4,818 cr total receivables. About ₹3,300 cr of subsidy was received in Q2.
 - **Cash flow:** FY26 CFO was only ₹138 cr vs PAT of ₹1,953 cr, as subsidy receivables built up. FCF was –₹754 cr.
-- **ROCE:** 27% in FY26, a multi-year high.
+- **ROCE:** 25% in FY26, just below FY25's multi-year high of 27%.
 
 ## Q2 FY27 concall takeaways (transcript filed 12 Nov 2026)
 - **Policy:** Urea Investment Policy-2026 has been approved. Chambal is preparing for a possible fourth urea plant, subject to government approvals, project economics and board approval.

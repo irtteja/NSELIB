@@ -33,11 +33,11 @@ Subsidiaries operate in Dubai, Bangladesh, Kenya and Thailand, plus Nina Percept
 ## Balance sheet & quality
 - **Net cash:** borrowings of ₹351 cr (Sep-26) vs investments of ₹4,131 cr. Reserves are ₹11,110 cr.
 - **Cash conversion:** strong. FY26 CFO was ₹2,828 cr vs PAT of ₹2,471 cr, and CFO/EBITDA was 105%. FCF was ₹2,239 cr.
-- **ROCE:** 30% in FY25–FY26, recovering from 24–25% in FY23–FY24.
+- **ROCE:** 31% in FY26 and 30% in FY24–FY25, recovering from 24–25% in FY22–FY23.
 - **Working capital:** 18 days, very lean.
 - **Other income:** ₹295 cr TTM, about 8% of PBT. It has grown with the treasury book.
 
-## Q2 FY27 concall takeaways (call ~28–29 Oct 2026; transcript filed 5 Nov)
+## Q2 FY27 concall takeaways (call 29 Oct 2026; transcript filed 5 Nov)
 - **Volume:**
   - Standalone revenue grew 21.7% with underlying volume growth (UVG) of 10.7%.
   - Consumer & Bazaar UVG was 11.1% and B2B UVG 9.2%.

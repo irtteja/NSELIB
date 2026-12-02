@@ -23,7 +23,7 @@ The business covers power transmission and power generation (gas and steam turbi
 Screener shows history only from the demerger. The early periods (8 and 5 months to Feb 2025) are irregular stubs, so FY25 comparisons are approximate (inference). TTM equals FY26 because the year ended in Sep 2026.
 
 **Q4 FY26 (Jul–Sep 2026) vs year-ago:**
-- Revenue was ₹3,453 cr (+30.4%) and PAT ₹652 cr (+81%).
+- Revenue was ₹3,453 cr (+30.5%) and PAT ₹652 cr (+81%).
 - OPM was 24%, against 18%.
 - The board recommended a ₹12/share dividend.
 
@@ -45,7 +45,7 @@ An analyst call was held on 27 Nov 2026, but only the audio recording link had b
 ## Ownership
 In Sep 2026:
 - Promoter (Siemens Energy group): 75.00%.
-- FIIs: 7.60%, up from 6.16% in Dec 2025 (the comparable period available).
+- FIIs: 7.60%, up from 6.16% in Sep 2025.
 - DIIs: 6.43%, down from 8.05%.
 - Public: 10.96%.
 

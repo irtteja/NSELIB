@@ -24,7 +24,7 @@ FY25 was hit by a −₹128 cr other-income item in Q4 (a one-off; nature not de
 
 **Q2 FY27 vs Q2 FY26:**
 - Revenue was ₹793 cr against ₹799 cr (−1%).
-- Operating profit was ₹106 cr against ₹74 cr, with OPM up from 9% to 13%. OPM has improved for six straight quarters.
+- Operating profit was ₹106 cr against ₹74 cr, with OPM up from 9% to 13%. OPM has not fallen in any quarter since the 1.8% low of Mar 2025 (9%, 9%, 11%, 11%, 12%, 13%).
 - Net profit was ₹63 cr against ₹37 cr (+70%).
 
 ## Balance sheet & quality
@@ -32,7 +32,7 @@ FY25 was hit by a −₹128 cr other-income item in Q4 (a one-off; nature not de
 - **Funding:** preferential-issue proceeds are still being utilised (monitoring-agency reports filed in Aug and Nov).
 - **Cash conversion:** historically weak. FY26 CFO was ₹322 cr against PAT of ₹123 cr (CFO/EBITDA 118%), a recovery from FY25's −₹97 cr. FCF has been negative for 3 of the last 4 years given PRS capex (fixed assets ₹748 cr to ₹1,429 cr).
 - **Working capital:** the cash conversion cycle rose to 113 days.
-- **Returns:** ROCE fell from 25% (FY24) to 11% (FY26). Tax rates have been volatile (42% in FY26).
+- **Returns:** ROCE fell from 25% (FY24) to 11% (FY26). Tax rates have been volatile (42% in FY25, 37% in FY26).
 
 ## Q2 FY27 concall takeaways (13 Nov 2026; transcript filed 16 Nov 2026)
 - **Tone:** the quarter was "pretty much on expected or targeted lines". The metro run-rate has reached the 200-car annual target pace.

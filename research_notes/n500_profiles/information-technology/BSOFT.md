@@ -9,7 +9,7 @@ Birlasoft provides software development, ERP (Oracle, SAP, JD Edwards), digital 
 In Q2 FY27:
 - Life Sciences and ERP posted a second straight quarter of growth.
 - Digital & Data grew 3.4% QoQ and ERP 2.9% QoQ.
-- E&U stayed soft after a work ramp-down at one European client. Management expects "no further downside" but no quick bounce-back.
+- E&U stayed soft after a work ramp-down at one European client. Management does not expect any further downside, but sees no quick bounce-back either.
 
 It is part of the $3 bn CK Birla Group.
 

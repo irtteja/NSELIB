@@ -33,7 +33,7 @@ Stage 3 EAD was 2.05% at Sep-26 vs 2.51% at Sep-25.
 - **Leverage:** borrowings of ₹2,85,168 cr against net worth of ₹43,879 cr give debt/equity of about 6.5x (inference), typical for an HFC.
 - **Provisions:** total ECL provisions were ₹4,292 cr vs ₹5,074 cr a year ago. Stage 3 PCR fell to 49% from 53%, so provision releases are flattering profit (inference).
 - **Funding cost:** incremental cost of funds was 6.91% in Q2, below the 7.29% average, which gives some tailwind.
-- **Cash flow:** CFO is negative every year because loan growth is funded by borrowing. ROE (Screener) was 16% in FY25 and FY26, against a 5-year average of 14%. Other income is negligible.
+- **Cash flow:** CFO is negative every year because loan growth is funded by borrowing. ROE (Screener) was 16% in FY24–FY25 and 14% in FY26, against a 5-year average of 14%. Other income is negligible.
 
 ## Q2 FY27 concall takeaways
 No transcript was filed on BSE during Aug–Nov 2026. The points below come from the 30 Oct presentation, the press release and secondary call summaries (web, not verified against a transcript):

@@ -49,20 +49,20 @@ Anthem is an integrated contract research, development and manufacturing organis
 - DIIs: 12.10% (vs 7.21%).
 - Public: 12.71% (vs 16.42%).
 - No pledge shown.
-- Promoter-group selling (Viridity Tone divestment) occurred in the Jun-26 quarter.
+- Promoter holding fell about 3.3 points in the Jun-26 quarter (74.67% to 71.42%); the seller is not identified in the raw inputs.
 
 ## Valuation
 P/E is 90.3 (batch; Screener 92.6, book value ₹58.2, implying about 18x book). Anthem is priced in line with CDMO peers Divi's (91.2x) and Laurus (101.6x), but with slower recent top-line growth. A 5-year range is not available (listed 2025). The stock is at its 52-week high.
 
 ## Recent filings & events (Aug–Nov 2026)
-- 8 Sep: settled the upside-sharing arrangement. About ₹127.7 cr from Viridity Tone's divestment was paid to the founders (Ajay Bhardwaj, Ganesh Sambasivam, K. Ravindra Chandrappa) after shareholders approved it at the 22 Jul 2026 AGM.
+- 8 Sep: disclosed settlement of an upside-sharing arrangement (amount and parties not in the raw inputs; see linked filing).
 - 3 Nov: Q2 results and investor presentation.
 - 5 Nov: audio recording.
 - 6 Nov: transcript.
 
 ## Bull case / Risks / What to watch
 - **Bull:** best-in-class margins, a commercial molecule count rising with innovator launches, a net-cash balance sheet, and Unit 4 capacity that doubles the platform.
-- **Risks:** lumpy quarterly revenue, customer concentration (not disclosed in sources read), execution risk on Unit 4, and a high multiple with other income supporting profit.
+- **Risks:** lumpy quarterly revenue, high customer concentration (top 5 customers about 50% and top 10 about 80% of revenue, per the CFO on the Q2 call), execution risk on Unit 4, and a high multiple with other income supporting profit.
 - **Watch:** H2 revenue run-rate, progress on Unit-4 commissioning, and new commercial molecules.
 
 ## Sources

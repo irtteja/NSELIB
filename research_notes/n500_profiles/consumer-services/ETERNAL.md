@@ -48,7 +48,7 @@ FY26 revenue jumped 169%. That is consistent with Blinkit moving to an inventory
 - **Food delivery:** competitive intensity was higher in Q2, "partly also driven by Zomato". Margins are expected to "remain flattish" over 1–2 years as surplus is reinvested in growth. CFO Akshant Goyal said the company is solving for absolute Adjusted EBITDA rather than margin percentage.
 - **Quick commerce:** store additions will accelerate from OND (Oct–Dec), mostly in smaller cities, where paybacks are said to be "extremely good" and competition is lower. Blinkit NOV growth (79% in Q2) is guided to pick up YoY from the December quarter. Management does not expect a short-term margin hit from the faster store additions.
 - **Store throughput:** NOV is about ₹9 lakh per store per day vs a steady-state guide of about ₹11 lakh. The blended capex per store is about ₹2.5 cr.
-- **Guidance:** the FY29 Adjusted EBITDA guidance of $1 bn is "maintained", but it is too early to revise. Management says competition in quick commerce has become "more predictable" after a 12-month period with 5–7 players.
+- **Guidance:** the FY29 Adjusted EBITDA guidance of $1 bn is maintained ("We maintain that guidance as of now"); management said it is "very early" in the three-year journey. Management says competition in quick commerce has become "more predictable" after a 12-month period with 5–7 players.
 - **dark.ai:** a few months from launch. Management expects it to be high gross margin and does not expect meaningful capex for now.
 
 ## Ownership (Sep 2026 vs Sep 2025)

@@ -10,7 +10,7 @@
 - **Products in development:** drone-defence radars, RF detection and jamming, jammer pods, COMINT/ELINT, optronics and defence microsatellites.
 - **Acquisition:** ST Advanced Composites became a wholly owned subsidiary on 17 Sep 2026. Total consideration was about ₹10 cr: ₹1.5 cr equity plus an ₹8.5 cr loan.
 
-## Financial trend (consolidated, ₹ cr)
+## Financial trend (standalone, ₹ cr — Screener shows only standalone figures for this company)
 | | FY22 | FY23 | FY24 | FY25 | FY26 | TTM* |
 |---|---|---|---|---|---|---|
 | Revenue | 311 | 453 | 520 | 708 | 925 | 767 |
@@ -21,7 +21,7 @@
 
 *Screener showed no TTM column, so TTM is the sum of the last four reported quarters (Dec 2025–Sep 2026).
 
-**Q2 FY27 vs Q2 FY26:**
+**Q2 FY27 vs Q2 FY26 (standalone):**
 - Revenue was ₹133 cr against ₹307 cr (−57%).
 - Net profit was ₹22 cr against ₹49 cr (−55%).
 - OPM was 24%, against 22%.
@@ -37,12 +37,12 @@
 - **Rating:** Crisil reaffirmed A+ with the outlook revised to Positive, and A1, on ₹775 cr of facilities (8 Sep 2026).
 
 ## Q2 FY27 concall takeaways (call held 9 Nov 2026)
-- **Guidance:** FY27 guidance is maintained at 20–25% revenue growth and 35–40% EBITDA margin. Delivering it requires executing roughly the current order book in two quarters; the CMD said "somewhere around that we need to execute in the next 2 quarters". By inference, H2 revenue would need to be about ₹860–910 cr, against ₹249 cr in H1.
+- **Guidance:** FY27 guidance is maintained at 20–25% revenue growth and 35–40% EBITDA margin. Asked whether about 50% of the order book must be executed to meet it, the CMD said "somewhere around that we need to execute in the next 2 quarters". By inference, H2 revenue would need to be about ₹860–910 cr, against ₹249 cr in H1.
 - **Orders:**
   - H1 inflow was ₹1,046 cr, of which ₹929 cr came in Q2, against ₹167 cr in Q2 FY26.
   - Orders on hand are ₹1,742 cr, plus ₹956 cr negotiated and awaiting formal receipt, for total visibility of about ₹2,698 cr.
   - The international book is only ₹32 cr.
-- **Pipeline:** management expects another ₹1,500–2,000 cr of orders beyond the current visibility. It says the company "has horsepower" for about ₹2,000 cr of inflow a year.
+- **Pipeline:** management expects another ₹1,500–2,000 cr of orders beyond the current visibility. Asked by an analyst whether the company "has horsepower" for about ₹2,000 cr of inflow a year, the CMD said the aim is "to reach much higher numbers".
 - **Capex:** about ₹150 cr is planned over 2 years, and the CMD suggested it could be "substantially more" given the product roadmap.
 - **Tone:** confident on demand (radar, EW, drone defence). Execution timing is the key debate in the Q&A.
 
@@ -76,7 +76,7 @@ DIIs are steadily adding. No pledge is shown.
 - **Watch:** Q3 revenue run-rate, conversion of the ₹956 cr of negotiated orders into firm contracts, and receivable days.
 
 ## Sources
-- Screener (consolidated): https://www.screener.in/company/DATAPATTNS/consolidated/ (accessed 1 Dec 2026)
+- Screener (consolidated page, which displays standalone figures): https://www.screener.in/company/DATAPATTNS/consolidated/ (accessed 1 Dec 2026)
 - Q2 FY27 transcript (call 9 Nov, filed 16 Nov 2026): https://www.bseindia.com/xml-data/corpfiling/AttachLive/94946030-3dff-474f-b95f-f5ac76c714ee.pdf
 - Q2 press release (6 Nov 2026): https://www.bseindia.com/xml-data/corpfiling/AttachLive/466bfc14-6e54-400b-bf5b-72d220b032bc.pdf
 - BEL order (21 Aug 2026): https://www.bseindia.com/xml-data/corpfiling/AttachLive/63b8779a-e0bb-4e08-8882-fc32c45abd2a.pdf

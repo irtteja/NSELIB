@@ -37,7 +37,7 @@ Adjusted EBITDA (company definition) was ₹357 cr in FY25 and ₹559 cr in FY26
 ## Q2 FY27 concall takeaways (call 29 Oct 2026; transcript filed 4 Nov 2026)
 - **Growth:** the CEO said every business line "grew faster than the market". Flow-based income rose ~25% YoY and volumes ~50% on UPI share gains. H1 GTV ex-infrastructure was up 20%+.
 - **Margins:** analysts flagged that H1 EBITDA margin was below the prior year. Management said heavy hiring of sales staff takes about nine months to pay back. Amrish Rau: "By no means I am actually trying to say that my EBITDA guidance will get lowered", and he expects H2 EBITDA to be "much higher" than H1.
-- **UPI MDR:** this is an option, not in the base case. ~70% of DCP transactions are UPI and monthly UPI GTV is ~₹20k cr, targeted at ₹33–34k cr in FY28. Timing of any MDR is "completely in NPCI's court".
+- **UPI MDR:** this is an option, not in the base case. Per the Q2 presentation, 70%+ of DCP transactions are UPI (the CEO said 75–77% on the call) and monthly UPI GTV is ~₹20k cr, targeted at ₹33–34k cr in FY28. Timing of any MDR is "completely in NPCI's court".
 - **New products:** an employee tax-benefit card (Nov–Dec 2026), gaming gift-card distribution, Bharat Yatra NCMC transit cards (~1,000/day via quick-commerce), and a large biller going live in Q3.
 - **International:** ~1 lakh daily transactions in the UAE (Emirates NBD, Wio), ~1 lakh POS in Malaysia and 50,000 in the Philippines.
 

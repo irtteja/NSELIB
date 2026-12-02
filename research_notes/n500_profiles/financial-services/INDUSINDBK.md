@@ -22,7 +22,7 @@ FCNR(B) mobilisation lifted deposits in Q2. Deposits and advances are back to do
 | EPS (₹) | 62.03 | 95.93 | 115.34 | 33.06 | 11.41 | 38.52 |
 | GNPA % | n/a | n/a | n/a | 3.13% (Mar-25) | 3.43% (Mar-26) | 2.73% (Sep-26) |
 
-**Q2 FY27 vs Q2 FY26:** interest earned was ₹11,796 cr vs ₹11,609 cr (+2%). PAT was ₹1,242 cr vs a loss of ₹437 cr. PAT rose 51% QoQ (Q1: ₹1,037 cr). NIM was 3.23%, against a normalised 3.35% in Q1. NNPA is 0.83%.
+**Q2 FY27 vs Q2 FY26:** interest earned was ₹11,796 cr vs ₹11,609 cr (+2%). PAT was ₹1,242 cr vs a loss of ₹437 cr. PAT rose 20% QoQ from a reported ₹1,037 cr in Q1 (51% on management's normalised Q1 base). NIM was 3.23%, against a normalised 3.35% in Q1. NNPA is 0.83%.
 
 ## Balance sheet & quality
 - Asset quality: GNPA has fallen from a peak of 3.64% (Jun-25) to 2.73%. Annualised net slippages are 1.67%, down 34 bp QoQ. MFI gross slippages are 3.3% (3.7% a year ago). Corporate net slippages were negative because recoveries exceeded new slippages.
@@ -31,7 +31,7 @@ FCNR(B) mobilisation lifted deposits in Q2. Deposits and advances are back to do
 - Deposits are ₹428,832 cr (Sep-26), back above their FY25 peak, and borrowings are ₹53,781 cr.
 
 ## Q2 FY27 concall takeaways (call 23 Oct 2026; transcript on bank website, BSE intimation 27 Oct)
-- **RoA ambition:** management is targeting "a 1% exit RoA for this year". Q2 reached 0.87%, and PAT grew 51% QoQ.
+- **RoA ambition:** management is targeting "a 1% exit RoA for this year". Q2 reached 0.87% (normalised Q1: 0.63%), and PAT grew 51% QoQ on the normalised Q1 base (20% on reported figures).
 - **Asset quality:** "improved across all sub-segments", and MFI underwriting changes made last year are showing up in lower slippages. The bank wrote off some loans in line with policy.
 - **Growth:** excluding FCNR loans, average advances grew 6% QoQ. Growth is focused on secured retail (home loans, LAP) while staying "selective" on unsecured lending.
 - **NIM:** 3.23%, diluted by low-yield FCNR-backed lending and a lower CASA mix. Rebuilding CASA is a priority.

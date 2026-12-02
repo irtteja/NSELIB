@@ -38,7 +38,7 @@ Net profit includes minority interest. EPS is attributable.
 - **Working capital:** 145 days vs 118 days a year earlier, on higher inventory.
 - **Cash flow:** FY26 CFO was ₹7,855 cr and FCF ₹5,502 cr, strong relative to PAT.
 - **Interest:** about ₹3,300 cr a year, consuming over a third of EBITDA.
-- **ROCE:** 8% in FY26 (3% FY25, 14% FY24).
+- **ROCE:** 10% in FY26 (8% FY25, 3% FY24).
 - **Refinancing:** a $500 mn term loan due Dec-26 was prepaid using $400 mn of refinancing to FY32.
 
 ## Q2 FY27 concall takeaways
@@ -46,7 +46,7 @@ The earnings call was held on 2 Nov 2026. The BSE filing of 6 Nov only links the
 - **Volumes:** global crop-protection volumes declined. UPL Corp revenue fell 8% and EBITDA 14% on weather and phasing in Brazil and LatAm, plus drought in Europe. North America and RoW each grew 19%.
 - **Diversification:** Specialty Chemicals grew 50% and Seeds/Post-harvest 12% in Q2. H1 Advanta was +18% and SUPERFORM +21%.
 - **Margins:** contribution margin was 42.9% (+100 bps). Lower SG&A offset input-cost inflation. UPL SAS India EBITDA margin was 23.2% (+50 bps).
-- **Capital priorities:** the CFO named them as "converting earnings into cash, deleveraging and improving returns." H2 focus is on inventory conversion.
+- **Capital priorities:** the presentation says FY27 strategic priorities "remain intact: improvement in Margins, PATMI, Deleveraging and Returns." NWC rose 27 days YoY on higher inventory, which is expected to fall as inventory is liquidated.
 - **Credit:** S&P moved UPL Corp's outlook to Positive (BB, 14 Aug). CRISIL moved UPL Ltd to Stable from Negative (AA+, 2 Sep).
 
 ## Ownership (Sep 2026 vs Sep 2025)
@@ -58,7 +58,7 @@ The earnings call was held on 2 Nov 2026. The BSE filing of 6 Nov only links the
 - LIC nominated a director in Nov-26.
 
 ## Valuation
-- P/E is 22.0 and P/B 6.3 on a depressed ROE of 7.6%.
+- P/E is 22.0 and P/B 6.3 (batch data) on a depressed ROE of 7.6%. On consolidated book value per share (Screener) P/B is only about 1.4x; the batch P/B appears to use a different (likely standalone) book.
 - That is cheaper than agro peers PI Industries (27.8x) and Sumitomo Chemical India (29.6x), reflecting leverage and cyclicality.
 - A 5Y median P/E is not shown in the source.
 - The stock is 30% below its 52-week high.

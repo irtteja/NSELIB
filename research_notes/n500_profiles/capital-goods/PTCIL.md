@@ -43,13 +43,13 @@ No earnings-call transcript was filed on BSE between Aug and Nov 2026, and none 
 - Press release: https://www.bseindia.com/xml-data/corpfiling/AttachLive/ef275f1e-4f7a-43f2-b3d1-776f3fe8a79c.pdf
 
 ## Ownership
-In Sep 2026:
-- Promoters: 56.46%, down from 59.72% in Sep 2025, with a 3.26-point drop in the last quarter.
-- FIIs: 8.39%, up from 3.86%.
-- DIIs: 10.07%, up from 8.45%.
-- Public: 25.07%.
+In Oct 2026 (post-QIP pattern; Sep 2026 figures in brackets, then Sep 2025):
+- Promoters: 56.46% (59.68%; 59.75% in Sep 2025). The 3.2-point drop reflects QIP dilution.
+- FIIs: 8.39% (4.24%; 3.41%).
+- DIIs: 10.07% (9.58%; 8.51%).
+- Public: 25.07% (26.50%; 28.32%).
 
-No pledge is shown. The Oct QIP (8,54,700 shares at ₹21,060) went largely to FPIs, including Capital Group's SMALLCAP World Fund (19.2%) and Fidelity funds. It will dilute promoter holding further.
+No pledge is shown. The Oct QIP (8,54,700 shares at ₹21,060) went largely to FPIs, including Capital Group's SMALLCAP World Fund (19.2%) and Fidelity funds; its dilution is already reflected in the Oct 2026 pattern.
 
 ## Valuation
 - **P/E:** about 287x trailing; P/B 31.8x.

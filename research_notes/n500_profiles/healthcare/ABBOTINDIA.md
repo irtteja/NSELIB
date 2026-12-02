@@ -16,8 +16,8 @@ Some of the portfolio is under price control, and the presentation flags this. A
 | Revenue | 4,919 | 5,349 | 5,849 | 6,409 | 6,929 | 7,199* |
 | Operating profit | 1,088 | 1,206 | 1,453 | 1,695 | 1,892 | 2,034* |
 | OPM % | 22% | 23% | 25% | 26% | 27% | 28%* |
-| Net profit | 799 | 949 | 1,201 | 1,414 | 1,552 | n/a |
-| EPS (₹) | 375.87 | 446.80 | 565.30 | 665.64 | 730.39 | n/a |
+| Net profit | 799 | 949 | 1,201 | 1,414 | 1,552 | 1,653* |
+| EPS (₹) | 375.87 | 446.80 | 565.30 | 665.64 | 730.39 | 777.85* |
 
 *TTM is summed from the last four quarters on Screener (Dec-25 to Sep-26).
 
@@ -25,7 +25,7 @@ Some of the portfolio is under price control, and the presentation flags this. A
 - Revenue: ₹1,951 cr vs ₹1,757 cr (+11%), after +7%, +7% and +4% in the prior three quarters.
 - Operating profit: ₹568 cr vs ₹502 cr (+13%). OPM was 29% vs 29%.
 - PBT: ₹610 cr vs ₹546 cr (+12%).
-- Q2 PAT was not captured in the source text (n/a).
+- PAT: ₹453 cr vs ₹415 cr (+9%).
 
 ## Balance sheet & quality
 - **Debt:** none. Borrowings of ₹154 cr are lease liabilities (inference).

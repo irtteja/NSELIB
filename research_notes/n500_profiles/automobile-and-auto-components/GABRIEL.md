@@ -29,7 +29,7 @@ Through "Project Rise" and "Project Jupiter", Gabriel acquired stakes in HL Mand
 ## Q2 FY27 concall takeaways (2 Nov 2026)
 - **Strategy:** the FORVIA seating JV is framed as a move into a "powertrain-agnostic category". FORVIA targets ~10% India seating share within five years.
 - **Industry:** in Q2, 2W production rose 16.5%, PV 25%, CV 34% and 3W 24%, helped by GST-led affordability and festive demand. Crude and commodity volatility were flagged.
-- **Associates:** HL Mando Anand and HL Klemove consolidate for a full quarter from Q3. HL Mando is about 60–65% Hyundai-linked, per management.
+- **Associates:** HL Mando Anand and HL Klemove consolidate for a full quarter from Q3. HL Mando is about 60–65% linked to Hyundai and Kia, per management.
 - **Capex:** management said consolidated capex "should be always running between INR1,000 crores to INR1,500 crores" (as transcribed; the time frame is unclear).
 - **Dividend:** interim dividend of ₹2.15/share (FV ₹1).
 

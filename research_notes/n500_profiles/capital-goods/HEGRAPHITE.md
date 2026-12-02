@@ -1,7 +1,7 @@
 # HEG Ltd. (HEGRAPHITE)
 *Capital Goods · Smallcap 250 · Mcap ₹10,224 cr · 1Y n/a (listed 27 Nov 2026) · P/E n/a · P/B n/a · ROE n/a · as of 30 Nov 2026*
 
-**In one line:** The newly listed, pure-play graphite-electrode business demerged from the old HEG (now HEG Advanced Materials). It runs the world's largest single-site UHP electrode plant (100,000 tpa, Mandideep) and exports 65–70% of output. Q2 FY27 revenue was up 24% YoY, and a ₹650 cr expansion to 115,000 tpa is targeted for Q1 CY2028.
+**In one line:** The newly listed, pure-play graphite-electrode business demerged from the old HEG (now HEG Advanced Materials). It runs the world's largest single-site UHP electrode plant (100,000 tpa, Mandideep) and exports 65–70% of output. Q2 FY27 revenue was up 6% YoY (PAT +29%), and a ₹650 cr expansion to 115,000 tpa is targeted for Q1 CY2028.
 
 ## Business
 - **Products:** graphite electrodes (UHP, HP and SHP grades) for electric-arc-furnace (EAF) and ladle-furnace steelmaking.
@@ -16,14 +16,14 @@ Screener had no data at fetch time (newly listed). The figures below are from th
 
 | | Q2 FY26 | Q1 FY27 | Q2 FY27 | H1 FY26 | H1 FY27 | FY26 |
 |---|---|---|---|---|---|---|
-| Revenue | 596.85 | 680.91 | 740.40 | 1,309.53 | 1,421.31 | 2,568.50 |
-| Other income | 95.23 | 36.82 | 52.51 | 729.99* | 99.33 | 56.59* |
+| Revenue | 696.85 | 680.91 | 740.40 | 1,309.53 | 1,421.31 | 2,568.50 |
+| Other income | 95.23 | 36.82 | 52.51 | 130.09* | 99.33 | 56.59 |
 | PBT | 151.23 | 127.24 | 192.47 | 230.81 | 319.71 | 200.88 |
 | PAT | 120.64 | 95.15 | 155.51 | 182.59 | 251.67 | 134.77 |
 
-*Column alignment for these OCR'd cells is uncertain.
+*H1 FY26 other income is derived as total income (₹1,439.62 cr) minus revenue (₹1,309.53 cr); the OCR'd cell was illegible. Q2 FY26 revenue ₹696.85 cr is confirmed by the segment table (graphite ₹686.21 cr plus power ₹10.64 cr) and by total income less other income.
 
-- **Q2 FY27 vs Q2 FY26:** revenue +24%, PAT +29%. Q2 FY27 PAT includes about ₹60.5 cr of fair-value gain on GrafTech shares (per notes), so core profit growth is lower (inference).
+- **Q2 FY27 vs Q2 FY26:** revenue +6%, PAT +29%. Q2 FY27 PAT includes about ₹60.5 cr of fair-value gain on GrafTech shares (per notes), so core profit growth is lower (inference).
 - **TTM PAT:** about ₹204 cr (FY26 ₹134.77 cr + H1 FY27 ₹251.67 cr − H1 FY26 ₹182.59 cr; inference), implying about 50x trailing P/E (inference).
 - **Costs:** Q2 depreciation ₹49.77 cr and finance cost ₹10.80 cr.
 

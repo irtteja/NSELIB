@@ -4,7 +4,7 @@
 **In one line:** Core operations keep improving: Q2 FY27 PAT rose 65% to ₹1,080 cr and advances 24%. But on 15 Oct the Supreme Court upheld the reinstatement of the ₹8,415 cr of AT-1 bonds written off in 2020, about a 240 bp pro-forma CET1 hit. That ruling, a review petition and a trustee's contempt threat explain the 30% fall from the high.
 
 ## Business
-Yes Bank is a reconstructed private bank. Japan's SMBC is the largest shareholder after its 2025 stake purchase; FII holdings rose to about 45% from 25% in Sep-25.
+Yes Bank is a reconstructed private bank. Japan's SMBC is the largest shareholder after its 2025 stake purchase; FII holdings jumped from about 25% (Jun-25) to about 45% (Sep-25) and are now 47.83%.
 - **Advances:** ₹3,09,510 cr (+23.7%; +17.6% excluding FCNR-linked foreign-currency term loans). Retail disbursements grew 35%, commercial banking 20.2%, corporate and institutional 31.4%.
 - **Deposits:** ₹3,54,004 cr (+19.5%). Retail and branch-led deposits are 58.8%, and CASA is ₹1,06,175 cr (+6.5%).
 - Total assets crossed ₹5 lakh cr.
@@ -32,7 +32,7 @@ Yes Bank is a reconstructed private bank. Japan's SMBC is the largest shareholde
 | RoA | 0.9% | 0.6% | — |
 | RoE | 8.2% | — | — |
 
-PAT included ₹395 cr of security-receipt gains (from the JC Flowers ARC portfolio).
+PAT included ₹395 cr of security-receipt gains (the SR portfolio from the loans sold to JC Flowers ARC; attribution is inference).
 
 ## Balance sheet & quality
 - GNPA is 1.2% (-40 bp YoY) and NNPA 0.2%. Gross slippages are 1.3% of advances.

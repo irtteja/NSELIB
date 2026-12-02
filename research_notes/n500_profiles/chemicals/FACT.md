@@ -35,7 +35,7 @@ Revenue is subsidy-dependent through the NBS regime.
 - **Leverage:** borrowings were ₹4,230 cr (Sep-26), up from ₹1,810 cr in FY24, against reserves of only ₹681 cr. The company is highly leveraged.
 - **Interest:** about ₹247 cr a year, which exceeds operating profit.
 - **Cash flow:** FY26 CFO was –₹996 cr and FCF –₹1,106 cr. The working-capital swing was large and was funded by debt.
-- **ROCE:** collapsed from 40% (FY22) to 7% (FY26).
+- **ROCE:** collapsed from 40% (FY21) to 4% (FY26).
 - **Other income:** ₹140 cr TTM, propping up PBT.
 - **Restructuring:** a pending DoF loan restructuring is cited by research coverage as the key balance-sheet lever (unverified in filings).
 

@@ -36,7 +36,7 @@ AI-influenced deals are 36% of the order book. Promoter is RPG Enterprises (Hars
 - **Returns:** ROCE was 21–25% over FY22–26 (23% in FY26).
 - **Working capital:** 20 days, with debtor days of 59.
 - **Other income:** meaningful. Treasury income was about ₹209 cr in FY26, around 20% of PBT.
-- **Payout:** rising, 45% in FY26.
+- **Payout:** 44% in FY26 (45% in FY25, 31% in FY24).
 - **People:** voluntary LTM attrition is low at 9.3%. Utilisation is 87.6%.
 
 ## Q2 FY27 concall takeaways

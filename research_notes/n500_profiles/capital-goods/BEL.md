@@ -22,7 +22,7 @@ BEL, under the Ministry of Defence, makes radars, electronic warfare and avionic
 
 ## Balance sheet & quality
 - **Debt:** effectively debt-free, with borrowings of ₹85 cr against reserves of ₹25,528 cr (Sep 2026).
-- **Cash conversion is the weak spot:** CFO was only ₹564 cr in FY26 against PAT of ₹6,062 cr (₹4,659 cr in FY25).
+- **Cash conversion is the weak spot:** CFO was only ₹1,541 cr in FY26 against PAT of ₹6,062 cr (₹564 cr in FY25, ₹4,659 cr in FY24).
 - **Working capital:** working capital days rose to 135 in FY26 from 18 in FY24, and Screener flags debtor days of about 170. Payment timing from the MoD is the main driver (inference).
 - **Returns:** ROCE was 27% (FY22), 30%, 35%, 39% (FY25) and 36% (FY26).
 - **Other income:** about ₹605 cr TTM, under 10% of PBT.
@@ -30,8 +30,8 @@ BEL, under the Ministry of Defence, makes radars, electronic warfare and avionic
 ## Q2 FY27 concall takeaways (3 Nov 2026, hosted by ICICI Securities)
 - **Guidance:** reiterated, not raised. Revenue growth is 15–20% (15%+). Management said H1 looks strong because production is spread more evenly across quarters. EBITDA margin guidance is about 28%.
 - **Orders:** FY27 inflow guidance is at least ₹25,000 cr excluding QRSAM, and ₹50,000–55,000 cr including it. The NGC (next-generation corvette) electronics package, about ₹20,000 cr, has been cleared. Management expects its line items "before March", and this could give a "positive surprise".
-- **QRSAM:** the order slipped about 7–8 months on procedural issues. BEL has started preparatory work early. Management said it is ">99%" confident of winning the program.
-- **Margins:** nomination and competitive orders carry "more or less similar margins". BEL bid jointly with L&T on P-75I.
+- **QRSAM:** an analyst put the slip at about 7–8 months; management cited the complexity of the documentation and said it has "not slipped that much". BEL has started preparatory work early. Management said it is ">99%" confident of winning the program.
+- **Margins:** nomination and competitive orders carry "more or less similar margins". BEL has bid jointly with L&T (50:50 consortium, L&T front-ending) on AMCA; P-75I may slip to next year.
 - **Exports:** one export order of about ₹1,700 cr is in the book. Management hopes to win counter-drone export orders.
 - **Tone:** confident and measured. It declined to upgrade guidance.
 

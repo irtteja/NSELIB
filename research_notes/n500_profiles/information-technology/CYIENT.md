@@ -36,7 +36,7 @@ TAO Digital, a US platform software and data-engineering firm, was acquired in Q
 - **Cash conversion:** good. CFO was ₹787 cr in FY26 against PAT of ₹463 cr. FCF was ₹693 cr.
 - **Returns:** ROCE fell from 22% (FY24) to 12% (FY26) and will be diluted further by acquisitions (inference).
 - **Working capital:** rising to 68 days, as DLM inventory is capital-intensive (inference).
-- **Payout:** 47% in FY26. Interim dividend of ₹12.
+- **Payout:** 42% in FY26 (47% in FY25). Interim dividend of ₹12.
 
 ## Q2 FY27 concall takeaways (call 22 Oct 2026; transcript filed 28 Oct 2026)
 - **Orders:** DET order intake was $158.4 mn, the highest ever for a Q2 (+21% YoY). It excludes TAO and a multi-year consumer-products frame agreement. Technology order intake was $10.3 mn (+39.7%).

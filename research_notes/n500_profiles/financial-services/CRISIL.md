@@ -22,11 +22,11 @@ CRISIL is a subsidiary of S&P Global (66.64%) that follows a January–December 
 ## Balance sheet & quality
 - **Net cash:** borrowings of ₹335 cr are mostly leases, against net worth of about ₹3,271 cr (Jun-26) and investments of ₹1,000 cr.
 - **Cash conversion:** strong. CY25 CFO was ₹756 cr against PAT of ₹766 cr (CFO/EBITDA 96%).
-- **Returns:** ROCE was 34% in CY25, down from 41% in CY23–CY24 as acquisitions such as PriceMetrix enlarge the capital base (inference).
+- **Returns:** ROCE was 33% in CY25 (34% in CY24), down from 41% in CY22–CY23 as acquisitions such as PriceMetrix enlarge the capital base (inference).
 - **Working capital:** debtor days are 69. Other income is about 9% of PBT.
 - **Dividends:** CRISIL pays quarterly interim dividends with a high payout.
 
-## Q2 FY27 concall takeaways
+## Q3 CY2026 (Jul–Sep) results takeaways
 CRISIL does not host earnings calls, and no transcript was filed. The points below come from the 23 Oct 2026 press release and investor presentation:
 - **Ratings:** CRISIL kept its leadership even though bond issuance by value fell 6.1% YoY in 9M CY26 amid elevated yields. Issuance rose 35.7% in Q3 on a low base. Bank credit growth was 19.1% (Aug-26).
 - **Research and analytics:** Coalition Greenwich growth moderated in Q3 after accelerated renewals in H1. Integral IQ added new logos.

@@ -36,7 +36,7 @@
 - **Leverage:** borrowings were ₹1,160 cr (Sep-26) vs investments of ₹1,250 cr and reserves of ₹5,085 cr, so the company is roughly net-debt neutral (inference). A ₹150 cr CP was issued on 9 Oct 2026.
 - **Cash conversion:** FY26 CFO was ₹382 cr vs PAT of ₹755 cr (CFO/EBITDA 64%), and FCF was negative (–₹63 cr). Working capital days rose to 57–69 from about zero in FY22–FY23.
 - **Other income:** up to ₹207 cr TTM, about 18% of PBT, a meaningful non-operating support.
-- **ROCE:** 22% (FY26), up from 4–5% in FY22–FY23.
+- **ROCE:** 22% (FY26), up from 4–5% in FY21–FY22.
 
 ## Q2 FY27 concall takeaways (transcript filed 28 Oct 2026)
 - **Guidance:** management is "confident in achieving our previously guided target of INR 1,100 crores plus PAT by FY28." H1 PAT was above ₹450 cr.

@@ -30,9 +30,9 @@ Oil & gas is 33% of sales, driven by Baker Hughes at the dedicated Strata (Site 
 - **Credit rating:** Crisil assigned AA- on ₹636 cr of bank facilities (24 Sep), migrating from ICRA A+ (Stable).
 - **Free cash flow:** negative every year since FY22 (–₹481 cr in FY26) as capex is built ahead of demand. CWIP is ₹705 cr. FY27 capex is guided at ₹350–370 cr.
 - **Working capital:** heavy but improving. Inventory days are about 345 and working capital days fell to 160 in FY26 from 279 in FY24.
-- **ROCE:** 10% in FY26, down from 33% in FY23, as large IPO and QIP-funded assets are still ramping up.
+- **ROCE:** 12% in FY26, down from 33% in FY22, as large IPO and QIP-funded assets are still ramping up.
 
-## Q2 FY27 concall takeaways (call ~30 Oct 2026; transcript filed 4 Nov)
+## Q2 FY27 concall takeaways (call 30 Oct 2026; transcript filed 4 Nov)
 - **Baker Hughes:** an entire new set of oilfield chemicals was commercialised and shipped in Q2. Management aims to be Baker Hughes's "strategic partner of choice." The 17 Nov agreement adds a dedicated Drag Reducing Agent (DRA) facility, with Aether as exclusive supplier. The contract value was not disclosed.
 - **Semiconductors:** first commercial shipments have begun. A dedicated block at Magnum is to start commercial production in Q4 FY27.
 - **Agro NCE contract:** with a global agrochemical innovator, after 12–16 months of qualification. It starts at 200–250 tpa in Q4 FY27 (Magnum block 4), with a path to about 600 tpa.

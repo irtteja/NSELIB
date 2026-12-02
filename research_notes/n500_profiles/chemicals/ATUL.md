@@ -28,7 +28,7 @@ Its integrated site is at Atul, Gujarat, with subsidiaries in the US, UK and Chi
 ## Balance sheet & quality
 - **Net cash:** borrowings of ₹169 cr vs investments of ₹2,808 cr (Sep-26). Reserves are ₹6,554 cr.
 - **Cash conversion:** strong in FY26. CFO was ₹1,023 cr vs PAT of ₹689 cr (CFO/EBITDA 113%), and FCF was ₹851 cr.
-- **ROCE:** 13% in FY26, recovering from 9% in FY25 but well below the 27–28% of FY20–FY21.
+- **ROCE:** 15% in FY26, recovering from 9% in FY24 (13% FY25) but well below the 27–28% of FY19–FY20.
 - **Other income:** ₹217 cr TTM, about 21% of PBT.
 - **Working capital:** about 69 days.
 

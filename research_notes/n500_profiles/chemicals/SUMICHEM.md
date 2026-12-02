@@ -28,7 +28,7 @@ Exports were about ₹300 cr in H1, with the branded share at 41% vs 34% a year 
 ## Balance sheet & quality
 - **Debt-free:** borrowings of ₹56 cr are leases (inference). Investments are ₹1,359 cr and reserves ₹3,198 cr.
 - **Cash conversion:** FY26 CFO was ₹446 cr vs PAT of ₹543 cr. FCF was ₹403 cr.
-- **ROCE:** 25% in FY26.
+- **ROCE:** 22% in FY26.
 - **Working capital:** high, at 154 days (inventory 166 days). Management is reducing inventory in H2.
 - **Other income:** ₹171 cr TTM, about 23% of PBT, from treasury.
 
@@ -60,7 +60,7 @@ Exports were about ₹300 cr in H1, with the branded share at 41% vs 34% a year 
 - 30 Oct: transcript filed.
 
 ## Bull case / Risks / What to watch
-- **Bull:** parent pipeline access (Topgrain and other proprietary launches); net cash and 25% ROCE; and the branded specialty portfolio growing about 22%.
+- **Bull:** parent pipeline access (Topgrain and other proprietary launches); net cash and 22% ROCE; and the branded specialty portfolio growing about 22%.
 - **Risks:**
   - A weak Rabi on El Niño and low reservoirs.
   - Channel inventory and pricing pressure.

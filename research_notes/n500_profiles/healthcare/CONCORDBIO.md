@@ -41,7 +41,7 @@ Concord makes niche fermentation-based APIs and finished formulations. API and f
 - **Debt-free:** borrowings ₹2 cr against reserves of ₹2,065 cr and investments of ₹533 cr.
 - **Cash conversion:** CFO was ₹267 cr in FY26 vs PAT of ₹259 cr (CFO/EBITDA 70%), and FCF ₹172 cr.
 - **Working capital:** very heavy and worsening. Inventory days were 485 and working-capital days 230 in FY26, typical of fermentation APIs but up sharply.
-- **ROCE:** high, 26–28% over FY24–FY26.
+- **ROCE:** 28% in FY24–FY25, falling to 17% in FY26 (Screener).
 - **Other income:** about ₹46 cr TTM, roughly 12% of PBT.
 
 ## Q2 FY27 concall takeaways (call 28 Oct 2026; transcript filed 3 Nov 2026)

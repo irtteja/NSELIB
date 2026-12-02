@@ -24,7 +24,7 @@ FY25 PAT includes other income of ₹259 cr, which looks one-off, possibly a gai
 **Q2 FY27 vs Q2 FY26:**
 - Revenue was ₹1,746 cr (+89.8%) and net profit ₹186 cr (+166%). OPM was 17%, against 12%.
 - Management reported EBITDA of ₹307 cr (+177%) at a 17.6% margin.
-- PAT before exceptional items was ₹220 cr (+214%). The exceptional charge was about ₹34 cr, related to the fire (inference).
+- PAT before exceptional items was ₹220 cr (+214%). The exceptional item was a ₹34.4 cr fire loss at AIL Dixon (investor presentation), above the ₹28 cr initial estimate in the 9 Sep filing.
 
 ## Balance sheet & quality
 - **Debt and cash:** cash was ₹1,434 cr against borrowings of ₹363 cr on 30 Sep. All borrowings were repaid in October, so the company is now debt-free (management). Reserves were ₹3,656 cr. The QIP placed 43.27 lakh shares at ₹3,467.

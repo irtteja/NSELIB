@@ -18,8 +18,8 @@ AU SFB is Jaipur-based and evolved from a vehicle-finance NBFC. It merged with F
 | PPOP | n/a | n/a | n/a | n/a | 5,109 | n/a |
 | Net profit | n/a | n/a | n/a | 2,106 | 2,641 | 3,154 |
 | EPS (₹, sum of quarters) | n/a | n/a | n/a | 28.31 | 35.37 | 42.11 |
-| GNPA % | n/a | n/a | n/a | 2.28% (Mar-25) | 2.10% (Mar-26)* | 1.99% (Sep-26) |
-*GNPA by quarter-end from Screener: Mar-25 2.28%, Dec-25 2.03%, Mar-26 2.10%.
+| GNPA % | n/a | n/a | n/a | 2.28% (Mar-25) | 2.03% (Mar-26)* | 1.99% (Sep-26) |
+*GNPA by quarter-end from Screener: Mar-25 2.28%, Dec-25 2.30%, Mar-26 2.03%, Jun-26 2.10%.
 
 **Q2 FY27 vs Q2 FY26:**
 - Interest earned: ₹5,612 cr vs ₹4,511 cr (+24%).

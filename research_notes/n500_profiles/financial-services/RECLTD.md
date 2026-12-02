@@ -15,7 +15,7 @@ REC is a Maharatna CPSE under the Ministry of Power and an NBFC-IFC. It lends fo
 | Net profit | 10,036 | 11,167 | 14,145 | 15,884 | 16,308 | 15,098 |
 | EPS (₹) | 38.11 | 42.41 | 53.72 | 60.32 | 61.93 | 57.34 |
 
-**Q2 FY27 vs Q2 FY26:** revenue was ₹15,000 cr vs ₹15,153 cr (-1%). PAT was ₹3,478 cr vs ₹4,415 cr (-21%). Financing margin fell to 29% from 37%. Standalone PAT was ₹3,391 cr (-23%, per press reports). TTM revenue has now declined for three quarters. Q2 disbursements were ₹53,541 cr (H1: ₹79,207 cr), and AUM rose ₹26,537 cr in the quarter (secondary reports).
+**Q2 FY27 vs Q2 FY26:** revenue was ₹15,000 cr vs ₹15,153 cr (-1%). PAT was ₹3,478 cr vs ₹4,415 cr (-21%). Financing margin fell to 29% from 37%. Standalone PAT was ₹3,391 cr (-23%, per press reports). Quarterly revenue has now declined YoY for three quarters. Q2 disbursements were ₹53,541 cr (H1: ₹79,207 cr), and AUM rose ₹26,537 cr in the quarter (secondary reports).
 
 ## Balance sheet & quality
 - Borrowings were ₹536,536 cr against net worth of ₹95,219 cr (Sep-26), so debt/equity is about 5.6x (inference). Net worth is reported as ₹94,325 cr (+14%).

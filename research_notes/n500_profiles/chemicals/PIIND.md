@@ -33,7 +33,7 @@
 - **Cash flow:**
   - FY26 was weak: CFO ₹474 cr vs PAT ₹1,321 cr, FCF –₹632 cr, and working capital days of 120.
   - Q2 FY27 reversed it: net working capital fell 18 days, releasing ₹298 cr. Operating cash flow was ₹910 cr vs ₹230 cr a year earlier.
-- **ROCE:** Screener's annual series shows 23–24%. Current ROCE has fallen to 15% and ROE to 11%.
+- **ROCE:** Screener's annual series shows 23–24% in FY24–FY25, falling to 15% in FY26; ROE is 11%.
 - **Other income:** ₹377 cr TTM, about a third of PBT, so the earnings dependence on treasury income is high.
 
 ## Q2 FY27 concall takeaways (transcript filed 12 Nov 2026)

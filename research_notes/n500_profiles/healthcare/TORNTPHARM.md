@@ -40,7 +40,7 @@ JB has been consolidated since the March-2026 quarter.
 - **ROCE:** fell from 27% (FY25) to 15% (FY26) because of acquisition goodwill and intangibles. Fixed assets went from ₹7,947 cr to ₹33,191 cr.
 - **Other income:** negative and not a contributor.
 
-## Q2 FY27 concall takeaways (call late Oct 2026; transcript dated 29 Oct 2026, hosted on company website)
+## Q2 FY27 concall takeaways (call 23 Oct 2026; transcript intimated to BSE 29 Oct 2026, hosted on company website)
 - **JB integration:** India divisions and field force have been merged. International deliveries were postponed by plant-network and QC harmonisation. Management called the impact "transient" and expects a gradual recovery.
 - **Synergies:** cost synergies are tracking "well ahead of our plan", but the ₹450 cr target is maintained, with a possible review around Q1–Q2 FY28.
 - **Margins:** no numeric guidance, but H2 EBITDA margin should be "little higher than 33.5%". JB margins should keep improving for 2–3 quarters. R&D rose to 4.2% of sales.

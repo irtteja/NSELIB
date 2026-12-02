@@ -34,7 +34,7 @@ CY21 includes ₹335 cr of other income (one-off).
 ## Balance sheet & quality
 - **Debt:** borrowings rose to ₹1,026 cr in Sep-26 from ₹79 cr in Mar-26. Fixed assets rose to ₹3,553 cr from ₹2,093 cr, consistent with the Tata Steel ASU transfer (inference). Debt/equity is about 0.24x on reserves of ₹4,303 cr (inference).
 - **Cash conversion:** good. FY26 CFO was ₹786 cr vs PAT of ₹549 cr, with CFO/EBITDA at 101%. FCF was thin (₹25 cr FY26, –₹739 cr FY25) because of the heavy capex cycle; CWIP was ₹1,343 cr in FY26.
-- **ROCE:** 17% in FY25–FY26.
+- **ROCE:** 18% in FY26 (17% in FY24–FY25).
 - **Working capital:** negative, at –40 days.
 
 ## Q2 FY27 concall takeaways

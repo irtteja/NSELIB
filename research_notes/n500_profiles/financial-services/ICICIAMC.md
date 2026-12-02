@@ -20,9 +20,9 @@ Alternates (PMS, AIF, private credit, real estate, PE, offshore advisory) had QA
 | Net profit | 1,454 | 1,516 | 2,050 | 2,651 | 3,308* | 3,540* |
 | EPS (₹) | n/a (pre-listing share base) | | | | | |
 
-*Starred figures are summed from Screener's quarterly data (computed); Screener's annual table stops at FY25. Annual EPS figures are not comparable because of a pre-listing share-capital change.
+*Starred figures are summed from Screener's quarterly data (computed); Screener's annual table stops at FY25. Screener marks FY22–FY23 and all quarterly figures (hence FY26, TTM and the Q2 comparison) as standalone, shown where consolidated figures are not available. Annual EPS figures are not comparable because of a pre-listing share-capital change.
 
-**Q2 FY27 vs Q2 FY26 (consolidated):** revenue ₹1,674 cr, +16.3%. Operating profit ₹1,215 cr vs ₹1,051 cr, +15.6%. OPM 73% vs 73%. Net profit ₹889 cr, +6.1%. PAT lagged because other income fell to ₹17 cr from ₹72 cr, as treasury income was hit by market volatility (inference). Operating PBT was ₹1,181 cr (management).
+**Q2 FY27 vs Q2 FY26 (standalone, per Screener):** revenue ₹1,674 cr, +16.3%. Operating profit ₹1,215 cr vs ₹1,051 cr, +15.6%. OPM 73% vs 73%. Net profit ₹889 cr, +6.1%. PAT lagged because other income fell to ₹17 cr from ₹72 cr, as treasury income was hit by market volatility (inference). Operating PBT was ₹1,181 cr (management).
 
 ## Balance sheet & quality
 - Essentially debt-free. Borrowings of about ₹116 cr are lease-type (inference). Net worth was about ₹2,313 cr at FY25, the latest annual balance sheet shown.

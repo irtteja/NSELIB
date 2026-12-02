@@ -38,7 +38,7 @@ FY26 includes the one-time ISB 2001 licensing income. The FY24 loss reflects exc
 - **Litigation:** settled the Humana price-fixing claims for USD 15.3 mn without admitting liability. Other US antitrust suits remain.
 
 ## Q2 FY27 concall takeaways (call 6 Nov 2026; transcript on company website, linked from BSE filing of 9 Nov)
-- **Margins:** H2 EBITDA margin should improve as the mix shifts to branded and innovative products and higher-margin US launches. The H1 field-force and oncology EM investments are done. No numeric guidance was given.
+- **Margins:** H2 EBITDA margin should improve as the mix shifts to branded and innovative products and higher-margin US launches. The H1 field-force and oncology EM investments were front-loaded. Management reiterated its earlier guidance of a year-on-year percentage improvement in margin rather than a specific number, kept net working capital at 110–115 days (in line with FY27 guidance) and expects gross debt to be zero by end-FY27.
 - **US:** management expects "a substantial injectable portfolio" in 2–3 years from Monroe plus in-licensed products, along with respiratory ANDAs (Flovent 110, ipratropium).
 - **RYALTRIS:** commercialised in 58 markets, with 10 more coming. US end-to-end commercialisation has been taken over in-house.
 - **Pipeline (Glenn Saldanha):** EMs will be "very, very substantial" in five years. Aumolertinib and trastuzumab launches start next year.

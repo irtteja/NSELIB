@@ -37,7 +37,7 @@ M&M Finance is a rural and semi-urban vehicle financier, 52.48% owned by Mahindr
 - Dividend payout is about 37%, a yield of about 2.6%.
 
 ## Q2 FY27 concall takeaways (21 Oct 2026; transcript filed 27 Oct, https://www.bseindia.com/xml-data/corpfiling/AttachLive/67225874-a234-4d91-b15c-05c9c9038abe.pdf)
-- **Guidance:** credit cost of 1.3–1.7% is maintained with "no near-term to long-term challenge" seen. The RoA aspiration is 2.2–2.5% (consolidated H1 2.3%).
+- **Guidance:** credit cost of 1.3–1.7% is maintained with management saying "I do not see any near-term to long-term challenge". The RoA aspiration is 2.2–2.5% (consolidated H1 2.3%).
 - **Growth:** MD & CEO Raul Rebello is "not changing our posture" on 16–18% medium-term AUM growth. Wheels will grow slightly ahead of the industry, with "alpha" from diversification. He will "not go against the tide" if tractors weaken.
 - **Monsoon/rural:** collections were tightened proactively and some exposure cut in drought-prone districts. H2 rural cash flows usually improve.
 - **Margins:** Q2 loan income was hit by the liquidity buffer and festive trade advances (seasonal). The repo hike will raise funding costs, partly offset by PSL-linked funding.

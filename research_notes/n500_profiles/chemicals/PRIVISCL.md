@@ -29,7 +29,7 @@
 - **Debt:** borrowings were ₹992 cr (Sep-26) vs reserves of ₹1,536 cr, so debt/equity is about 0.63x (inference). Interest is falling (₹70 cr TTM vs ₹102 cr in FY24).
 - **Cash conversion:** improved. FY26 CFO was ₹550 cr vs PAT of ₹317 cr, with FCF of ₹230 cr.
 - **Working capital:** inventory is heavy at about 235 days.
-- **ROCE:** 16% in FY26, recovering from 6% in FY24.
+- **ROCE:** 22% in FY26, recovering from 6% in FY23.
 - **Incentives:** state incentives were small, ₹1.6 cr this year vs ₹9 cr last year.
 
 ## Q2 FY27 concall takeaways (call 30 Oct 2026; transcript filed 3 Nov)

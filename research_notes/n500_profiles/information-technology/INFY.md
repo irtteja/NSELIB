@@ -26,11 +26,11 @@ Infosys provides consulting, technology, outsourcing and digital services: cloud
 - **Cash conversion:** CFO was ₹33,986 cr in FY26 against PAT of ₹29,474 cr (115%). FCF was ₹31,259 cr. Q2 FCF was $928 mn.
 - **Returns:** ROCE has been stable at 37–40% since FY22 (40% in FY26). The 5-year average ROE is 31%.
 - **Working capital:** 33 days in FY26, with debtor days of 72.
-- **Other income:** ₹3,033 cr in FY26, about 10% of PBT. It dipped to −₹150 cr in Q3 FY26.
-- **Payout:** 67% in FY26. The policy returns 85% of FCF.
+- **Other income:** ₹3,033 cr in FY26, about 8% of PBT. It dipped to −₹150 cr in Q3 FY26.
+- **Payout:** 66% in FY26 (67% in FY25). The policy returns 85% of FCF.
 
-## Q2 FY27 concall takeaways (results press conference, 23 Oct 2026; transcript filed 28 Oct 2026)
-The filed transcript is of the post-results media call.
+## Q2 FY27 concall takeaways (press conference and earnings call, 23 Oct 2026; transcripts filed 28 Oct 2026)
+The filing contains both the post-results media call and the analyst earnings call.
 - **Guidance:** FY27 revenue guidance was cut to 1–2% constant currency, from 1.5–3%. Operating margin guidance is unchanged at 20–22%. The CFO cited "pricing pressure on the back of competitive intensity and higher ask on productivity" and softer volumes.
 - **Deals:** large-deal TCV was $5.2 bn, including a net-new deal of more than $2 bn over seven years. It is expected to add over 1% to growth next year. A $1 bn renewal was also signed. More mega deals are in the pipeline.
 - **AI:** AI revenue was 10.5% of revenue, up from 8.2% in Q1, and grew 29% QoQ.

@@ -19,7 +19,7 @@ The Screener consolidated page carries only pre-2019 data, so the standalone pag
 | Financing profit | 614 | 814 | 1,128 | 1,443 | 1,472 | 1,459 |
 | Net profit | 454 | 604 | 836 | 1,072 | 1,099 | 1,117 |
 | EPS (₹) | 15.57 | 20.71 | 28.58 | 36.43 | 37.22 | 37.86 |
-| GNPA/Stage-3 % (Mar qtr) | n/a | n/a | n/a | 1.79 | 3.18 | 3.48 (Sep-26) |
+| GNPA/Stage-3 % (Mar qtr) | 1.05 | 1.36 | 1.38 | 1.79 | 3.37 | 3.48 (Sep-26) |
 
 **Q2 FY27 vs Q2 FY26:**
 - Revenue: ₹858 cr vs ₹799 cr (+7%).

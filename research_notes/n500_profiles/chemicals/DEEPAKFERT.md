@@ -30,10 +30,10 @@ Its world-scale ammonia plant at Taloja runs on a 15-year LNG contract. New TAN 
 - **Leverage:** borrowings were ₹5,476 cr (Sep-26) vs reserves of ₹7,455 cr, so gross debt/equity is about 0.7x (inference). Net debt/EBITDA is 1.5x per management.
 - **Capex:** CWIP is ₹3,640 cr (Gopalpur and Dahej).
 - **Cash flow:** FY26 was weak. CFO was ₹206 cr vs PAT of ₹739 cr (CFO/EBITDA 28%), and FCF was –₹1,363 cr. Working capital days rose to 30.
-- **ROCE:** 16% in FY26. It should improve once the CWIP is capitalised (inference).
+- **ROCE:** 11% in FY26 (16% in FY25). It should improve once the CWIP is capitalised (inference).
 - **Tax:** ITAT dismissed the department's appeals for AY2013-14 to AY2018-19 on ₹215 cr of disputed taxable income (13 Nov), a favourable outcome.
 
-## Q2 FY27 concall takeaways (call ~13–16 Nov 2026; transcript filed 20 Nov)
+## Q2 FY27 concall takeaways (call 16 Nov 2026; transcript filed 20 Nov)
 - **Integration:** management credits the LNG-to-ammonia-to-downstream chain as "both a risk mitigator as well as a margin enhancer." Q2 margin was the highest of any Q2 in five years.
 - **Capex cycle:**
   - Gopalpur TAN and Dahej nitric acid are about 98% complete.

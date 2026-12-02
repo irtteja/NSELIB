@@ -34,7 +34,7 @@ FY22 includes Aarti Pharmalabs before its demerger.
 - **Leverage:** borrowings were ₹5,186 cr (Sep-26) vs reserves of ₹6,083 cr, so debt/equity is about 0.85x (inference). Net debt is above ₹4,650 cr, swollen by raw-material-driven working capital.
 - **Interest:** about ₹350 cr a year, roughly a quarter of EBITDA.
 - **Free cash flow:** negative for 7+ years (–₹340 cr in FY26) on a sustained capex programme. CWIP is ₹2,222 cr. FY27 capex is guided at ₹700–800 cr.
-- **ROCE:** 6% in FY26, down from 22% in FY23. Returns are depressed until Zone IV ramps up.
+- **ROCE:** 7% in FY26, down from 22% in FY22. Returns are depressed until Zone IV ramps up.
 - **Working capital:** negative days (–64) in FY26, reflecting supplier credit.
 
 ## Q2 FY27 concall takeaways (transcript filed 6 Nov 2026)

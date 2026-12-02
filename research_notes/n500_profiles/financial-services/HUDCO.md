@@ -27,7 +27,7 @@ It also provides consultancy. About ₹20,000 cr of the book is a low-spread (40
 ## Balance sheet & quality
 - **Leverage:** borrowings rose to ₹1,65,159 cr (Sep-26) from ₹1,07,297 cr (Mar-25), against net worth of about ₹22,957 cr. Debt/equity is about 7.2x (inference), rising fast with growth.
 - **Cash flow:** CFO was −₹33,912 cr in FY26 (loan growth), so it is not meaningful for cash conversion.
-- **Returns:** Screener ROE was 13% in FY25 and 16% in FY26. The batch ROE of 28.3% is inflated by the Q4 tax credit (inference).
+- **Returns:** Screener ROE was 16% in FY25 and 20% in FY26. The batch ROE of 28.3% is inflated by the Q4 tax credit (inference).
 - **Asset quality:** GNPA is about 0.7% and NNPA 0.04%. Legacy cases are under various stages of resolution.
 
 ## Q2 FY27 concall takeaways (6 Nov 2026; transcript filed 10 Nov, https://www.bseindia.com/xml-data/corpfiling/AttachLive/37fd524c-437e-4777-af8c-76b05ba573ff.pdf)

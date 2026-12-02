@@ -34,7 +34,7 @@ FY23 included ₹2,792 cr of other income from the wholesale run-down and divest
 - RoA 2.60%, RoE 13.56%
 
 ## Balance sheet & quality
-- Borrowings were ₹1,23,869 cr against net worth of ₹29,267 cr (Sep-26), so debt/equity is about 4.2x (inference). It was 3.4x in Mar-25 and has risen with growth.
+- Borrowings were ₹1,23,869 cr against net worth of ₹29,267 cr (Sep-26), so debt/equity is about 4.2x (inference). It was 3.6x in Mar-25 and has risen with growth.
 - CFO has been negative (FY25 -₹16,587 cr, FY26 -₹14,189 cr) as the loan book grows, funded by debt.
 - ROE (Screener) is about 11% in FY25–26 and 13.6% in Q2.
 - Credit cost was 2.46%, down from 2.54% in Q1. GNPA was not captured in the sources read (n/a).
@@ -45,7 +45,7 @@ FY23 included ₹2,792 cr of other income from the wholesale run-down and divest
   - credit cost of 2–2.2% by Q4 FY27
   - RoA of 2.8–3.0% at Q4 FY27 exit
   - FY31 targets: RoA 3.0–3.2%, RoE 16–18%
-- **Rural caution:** disbursements were deliberately "attenuated" because of a monsoon at about 87% of LPA. Management will "carefully increase" rural lending now that the kharif outlook is clearer.
+- **Rural caution:** management "consciously chose to attenuate" rural disbursements because of a monsoon at about 87% of LPA. Management will "carefully increase" rural lending now that the kharif outlook is clearer.
 - **IRDAI consultation paper:** it proposes deep cuts to credit-life and motor commissions. LTF is lobbying through the FIDC for a glide path and expects "minimal disruption" to Lakshya 2031 goals. This is a fee-income risk.
 - **Growth engines:**
   - Project Hercules, an agentic-AI cross-sell engine: gold-loan cross-sell lead conversion is 14%+, with a showcase at the 15 Dec Investor Digital Day.

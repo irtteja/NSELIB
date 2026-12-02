@@ -35,7 +35,7 @@ The board approved setting up a wholly owned subsidiary in Taiwan (24 Oct 2026).
 - **Debt:** borrowings of ₹333 cr. Management reports zero net debt, with net cash of ₹14 cr at 30 Sep 2026.
 - **Working capital:** heavy. The cash conversion cycle is 94 days, with receivables at 62 days and inventory at 117 days, deliberately stocked for order-book execution. Other assets swelled to ₹4,005 cr.
 - **Cash conversion:** historically weak (FY25 CFO −₹13 cr). FY26 CFO was ₹171 cr against PAT of ₹206 cr.
-- **Returns:** ROE is very high (80% per BSE) given the small equity base before the QIP. It will normalise post-QIP (inference). Ratios were not shown on Screener.
+- **Returns:** ROE is very high (80% per BSE) given the small equity base before the QIP. It will normalise post-QIP (inference). Screener's headline ratios (ROE, P/E) were blank; its standalone FY26 ROCE was 37%.
 - **Dividend:** low payout (8% in FY26).
 
 ## Q2 FY27 concall takeaways (call 26 Oct 2026; transcript filed 29 Oct 2026)

@@ -23,7 +23,7 @@ For an insurer, Screener's "Sales" is net premium plus investment income, and it
 - Borrowings (subordinated debt) were ₹3,099 cr against net worth of about ₹19,468 cr in Sep 2026. A further ₹500 cr 10-year NCD at 8.54% was allotted on 30 Nov 2026. Solvency was 180%, against a regulatory minimum of 150%.
 - AUM was ₹4.1 trillion (+14% YoY), and investments on the balance sheet were ₹410,087 cr.
 - CFO was ₹22,625 cr in FY26 and ₹15,597 cr in FY25. Life-insurer CFO mostly reflects premium inflows, so it should not be read as cash conversion of earnings.
-- ROE has been about 11% over 3 and 5 years (Screener). TTM other income was ₹1,021 cr. Tax rates of -61% in FY25 and -40% in FY26 inflated reported PAT (Screener).
+- ROE has been about 11% over 3 and 5 years (Screener). TTM other income was ₹1,021 cr. Tax rates of -61% in FY24 and -40% in FY25 inflated reported PAT (Screener).
 - Persistency: 13th month 83% and 61st month 66%. Management called these "softer" in ULIP renewals and in one cohort of non-par business.
 
 ## Q2 FY27 concall takeaways (call 15 Oct 2026; transcript filed 23 Oct 2026)

@@ -25,7 +25,7 @@ New India Assurance is India's largest non-life insurer, 85.44% owned by the Gov
 - **Capital:** no borrowings. Net worth is ₹28,200 cr (Sep-26) excluding the fair-value change account, which also fell (₹18,708 cr to ₹13,878 cr in the results table, as OCR-read).
 - **Solvency:** fell to 1.61x from 1.80x in Q1 (web). This is close to the 1.5x regulatory minimum (inference), so capital is a live issue.
 - **Cash flow:** CFO has been negative every year since FY22 (FY26 −₹4,532 cr). Claims payments are running ahead of premiums net of investment income.
-- **Returns:** ROCE was 4–5% in FY25–FY26. The business has been structurally low-return with heavy reliance on investment income and gains (other income ₹888 cr in FY26).
+- **Returns:** ROCE was 4% in FY25–FY26 (5% in FY24). The business has been structurally low-return with heavy reliance on investment income and gains (other income ₹888 cr in FY26).
 - **Audit:** the Q2 limited review carries a qualified conclusion on unreconciled balances (Note 5). Emphasis-of-matter items cover unprovided tax demands, internal-control and internal-audit strengthening, and reporting-period changes at foreign branches.
 
 ## Q2 FY27 concall takeaways

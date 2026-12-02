@@ -28,7 +28,7 @@ ABSLAMC is a joint venture of Aditya Birla Capital and Sun Life (Canada).
 ## Balance sheet & quality
 - **Balance sheet:** essentially debt-free (₹61 cr of lease liabilities). Investments were ₹3,812 cr against net worth of ₹3,882 cr.
 - **Cash conversion:** good. FY26 CFO was ₹812 cr against PAT of ₹975 cr (CFO/EBITDA 86%).
-- **Returns:** ROCE was 36% in FY26, down from 45–50% in FY21–FY23.
+- **Returns:** ROCE was 32% in FY26 (36% in FY25), down from 45–50% in FY20–FY22.
 - **Treasury dependence:** quarterly other income swings with markets (₹162 cr in Q1 FY27, ₹42 cr in Q2, −₹33 cr in Q4 FY26), so earnings volatility is high.
 - **Costs:** ESOP cost was ₹12–13 cr in Q2. Headcount is being added in passives.
 

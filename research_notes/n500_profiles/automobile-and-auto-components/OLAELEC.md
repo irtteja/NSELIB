@@ -24,7 +24,7 @@ In Q2 FY27 it moved from company-owned stores to dealers. The first dealer opene
 - **Net loss:** ₹362 cr vs ₹418 cr. OPM was –52% vs –29%.
 - **Gross margin:** about 30%, roughly stable QoQ, per management.
 - **Adjusted operating EBITDA:** –₹246 cr, compared with –₹195 cr in Q1.
-- **Volumes:** about 35,000–36,000 units, against roughly 40,000 a "charger unavailability" shortfall would otherwise have allowed.
+- **Volumes:** about 35,000–36,000 units; management says volumes would have been ~40,000–41,000 but for charger unavailability delaying deliveries.
 
 ## Balance sheet & quality
 - **Debt:** consolidated borrowings were ₹2,039 cr on Screener (Sep 2026), and management cites about ₹1,800 cr. Auto/OEM debt is falling while cell-project debt has risen to ₹1,482 cr.
@@ -34,7 +34,7 @@ In Q2 FY27 it moved from company-owned stores to dealers. The first dealer opene
 - **Capex:** CWIP of ₹1,067 cr was capitalised into fixed assets in H1 FY27, consistent with the cell plant COD (inference).
 
 ## Q2 FY27 concall takeaways (12 Nov 2026; transcript filed 17 Nov)
-- **Demand vs supply:** "demand is no longer our constraint", says management. The pace is now set by the supply-chain ramp, with a paid-order backlog and 15 days of channel inventory.
+- **Demand vs supply:** "Demand is no longer a constraint", says the founder. The pace is now set by the supply-chain ramp, with a paid-order backlog and 15 days of channel inventory.
 - **Opex:** ₹369 cr in Q2, against an adjusted ₹390 cr in Q1. Closing the D2C stores should cut costs further.
 - **Cash flow:** the founder expects "a near-to-mid-term free cash flow generation scenario" for Auto as working capital turns negative under dealers.
 - **Cells:** the ACC PLI timeline has been extended to 2031, and incentives are expected from next quarter.
@@ -48,7 +48,7 @@ In Q2 FY27 it moved from company-owned stores to dealers. The first dealer opene
 - **Pledge:** not shown on Screener.
 
 ## Valuation
-P/E is not meaningful because of losses. P/B is 1.4x, and mcap is about 9x TTM revenue. Within this batch, Olectra (45.8x P/E) and JBM Auto (44.8x), the bus-EV peers, are profitable, which makes for a weak comparison. The stock is 35% below its 52-week high.
+P/E is not meaningful because of losses. P/B is about 4.2x on Screener (price ₹30.5 vs book value ₹7.27; the 1.4x in the header is from the batch screen and looks wrong), and mcap is about 9x TTM revenue. Within this batch, Olectra (45.8x P/E) and JBM Auto (44.8x), the bus-EV peers, are profitable, which makes for a weak comparison. The stock is 35% below its 52-week high.
 
 ## Recent filings & events (Aug–Nov 2026)
 - **28 Aug:** company secretary resigned. Press releases and Reg 30 disclosures issued.

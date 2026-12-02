@@ -28,7 +28,7 @@ H1 FY27 revenue was ₹5,032 cr (+38%) and PAT ₹2,118 cr (+78%), driven by an 
 - **Cash conversion:** excellent. CFO was ₹2,638 cr in FY26 against PAT of ₹2,639 cr, and FCF was ₹2,587 cr. Capex is negligible.
 - **Returns:** ROCE rose from 36% (FY22) to 45% (FY26). The BSE ROE is 71.7%, boosted by near-100% payouts shrinking equity.
 - **Working capital:** 37 days. Debtor days are 64.
-- **Payout:** 97% in FY26 and 132% TTM. Reserves fell in FY26 despite higher profit.
+- **Payout:** 132% in FY26 (97% in FY25). Reserves fell in FY26 despite higher profit.
 - **Tax disputes:** legacy penalty orders received (see filings).
 
 ## Q2 FY27 concall takeaways

@@ -33,7 +33,7 @@ The US and India are strong; Europe, where revenue is auto-dominated, is soft. P
 - **Returns:** ROCE fell from 48% (FY22–23) to 30% (FY26) as margins compressed.
 - **Working capital:** high debtor days, at 105 (FY26).
 - **Other income:** volatile. It swung to −₹50 cr in Q3 FY26, with FX-related movements (inference).
-- **Payout:** 60% in FY26 and 74% TTM.
+- **Payout:** 74% in FY26 (60% in FY25).
 
 ## Q2 FY27 concall takeaways (call 13 Oct 2026; transcript filed 19 Oct 2026)
 - **Verticals (QoQ, constant currency):** Transportation +2% on new deals, including a multi-year aerospace win. Media & Communications +3.4% on ramp-ups and AI deals. Healthcare +3.5%; management said it "bottomed out last quarter".

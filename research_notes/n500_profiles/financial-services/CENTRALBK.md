@@ -33,7 +33,7 @@ Central Bank of India is a large public-sector bank with 4,622 branches. Total b
 - **Provisions:** PCR is 97.16%. For ECL from 1 Apr 2027, management refers to a ₹1,525 cr requirement disclosed last quarter and says provisioning is under way.
 - **Slippages:** the Q2 slippage ratio was 1.24%, within the 1.25% quarterly guidance.
 - **Earnings mix:** other income was ₹5,458 cr TTM, more than 80% of PBT, so profits depend heavily on fees, treasury and written-off recoveries. Written-off recovery was ₹485 cr in Q2, and a ~₹700 cr aviation-account recovery is expected.
-- **Returns:** ROE (Screener) rose to 11% in FY26 from 4% in FY23.
+- **Returns:** ROE (Screener) rose to 12% in FY26 from 4% in FY22.
 
 ## Q2 FY27 concall takeaways (19 Oct 2026; transcript filed 23 Oct, https://www.bseindia.com/xml-data/corpfiling/AttachLive/f6dc8136-578c-47fe-82d8-661178e855ff.pdf)
 - **Growth beat:** business grew 20.5% against 14–15% guidance, deposits 14.4% against 10–12%, and advances 29.8% against 14–16%.

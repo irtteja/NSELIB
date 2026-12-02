@@ -4,7 +4,7 @@
 **In one line:** India's largest gold lender is still growing AUM at more than 40% and profit at more than 35%. But Stage II assets jumped about 12x in Q2 FY27 as customers adjusted to new interest-servicing rules. That, a GST search and gold-price volatility have taken the stock down 39% from its high to about 8x earnings.
 
 ## Business
-Muthoot Finance is India's largest gold-loan NBFC, with 4,800+ branches and 204 tonnes of gold held as security (Sep-26). Consolidated loan AUM was ₹2,09,317 cr (+42% YoY), of which gold loans were ₹1,93,212 cr (+46%). Standalone AUM was ₹1,87,810 cr, with average gold AUM per branch of ₹34 cr and 69 lakh active customers. Subsidiaries:
+Muthoot Finance is India's largest gold-loan NBFC, with a group network of 7,904 branches and 204 tonnes of gold held as security (Sep-26). Consolidated loan AUM was ₹2,09,317 cr (+42% YoY), of which gold loans were ₹1,93,212 cr (+46%). Standalone AUM was ₹1,87,810 cr, with average gold AUM per branch of ₹34 cr and 69 lakh active customers. Subsidiaries:
 - Muthoot Money: AUM ₹12,716 cr, +99%
 - Belstar Microfinance: AUM ₹7,876 cr, back to profit (₹144 cr H1)
 - Muthoot Homefin: AUM ₹3,460 cr
@@ -25,7 +25,7 @@ The Muthoot family holds 73.35%.
 **Q2 FY27 vs Q2 FY26:** revenue was ₹9,998 cr vs ₹7,283 cr (+37%). PAT was ₹3,278 cr vs ₹2,412 cr (+36%). Financing margin held at 44%. Standalone NIM fell to 11.93% from 12.66%. H1 standalone PAT was ₹5,527 cr (+26%), and consolidated H1 PAT ₹6,103 cr (+39%).
 
 ## Balance sheet & quality
-- Borrowings were ₹180,184 cr against net worth of ₹43,926 cr, so debt/equity is about 4.1x (inference). It was 3.5x in Mar-25, and leverage has risen quickly with growth.
+- Borrowings were ₹180,184 cr against net worth of ₹43,926 cr, so debt/equity is about 4.1x (inference). It was 3.4x in Mar-25, and leverage has risen quickly with growth.
 - **Asset quality alert (standalone, presentation):**
   - Stage II loans rose to ₹23,467 cr in Sep-26 from ₹1,876 cr in Jun-26.
   - Stage III rose to 3.87% from 2.28% QoQ and 2.25% YoY. Net Stage III is 3.41%.

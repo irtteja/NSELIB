@@ -35,7 +35,7 @@ No primary transcript was found on BSE or NSE archives during this run; BSE Ltd'
 - **Regulation:** a SEBI expiry-day settlement change (last-half-hour VWAP) takes effect in Dec 2026; management called it "a very positive move". MSCI index derivatives await approval. Pricing changes will come "at the appropriate time".
 
 ## Ownership
-There is no promoter. In Sep 2026 FIIs held 17.10%, DIIs 25.89% and the public 56.70%. A year earlier the figures were 16.25%, 19.91% and 63.76%. DIIs rose 6.0 pp. Shareholders more than doubled to 11.6 lakh, showing heavy retail participation. No pledge.
+There is no promoter. In Sep 2026 FIIs held 17.10%, DIIs 25.89% and the public 56.70%. A year earlier the figures were 16.25%, 19.91% and 63.76%. DIIs rose 6.0 pp. Shareholders numbered 11.6 lakh, down from 12.9 lakh in Sep 2025 but more than double the 5.4 lakh of Sep 2024, showing heavy retail participation. No pledge.
 
 ## Valuation
 P/E is 52.4, similar to Groww (51.8x) and above ICICI Prudential AMC (41.6x), the other capital-markets plays in this batch. A 5-year median P/E is not available, and the multiple has re-rated sharply with earnings since FY24. The stock is up 39.6% over a year and 8.9% below its 52-week high.

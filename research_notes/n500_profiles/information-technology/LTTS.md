@@ -31,7 +31,7 @@ In Q2 FY27 Sustainability grew 13.4% YoY with a 29.5% segment margin. Mobility m
 - **Returns:** ROCE peaked at 33% in FY23 and was 27% in FY25–26.
 - **Working capital:** 35 days. Q2 DSO was 78 days, of which billed DSO was 60.
 - **One-offs:** the ₹165 cr divestment gain in Q2 FY27, so underlying PAT is closer to ₹380 cr (inference).
-- **Payout:** 46% in FY26. Interim dividend of ₹20 per share.
+- **Payout:** 48% in FY26 (46% in FY25). Interim dividend of ₹20 per share.
 
 ## Q2 FY27 concall takeaways (call 19 Oct 2026; transcript filed 25 Oct 2026)
 - **Margins:** the CFO said EBIT reached the "committed mid-16% margin aspiration ahead of time by a couple of quarters". Gross margins improved in all segments.

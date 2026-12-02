@@ -31,7 +31,7 @@ Recent acquisitions include Cymotive (auto cybersecurity) and earlier Caresoft/P
 
 ## Balance sheet & quality
 - **Debt:** net cash of about ₹620 cr. It fell after a ₹140 cr dividend and about ₹100 cr of initial Cymotive payment. Borrowings are ₹764 cr.
-- **Goodwill:** fixed assets including goodwill doubled to ₹3,997 cr in FY26 on acquisitions.
+- **Goodwill:** fixed assets including goodwill doubled to ₹3,985 cr in FY26 on acquisitions (₹3,997 cr at Sep 2026).
 - **Cash conversion:** strong. CFO was ₹1,195 cr in FY26 against PAT of ₹637 cr. DSO rose to 53 days from 51.
 - **Returns:** ROCE fell from 40% (FY25) to 26% (FY26).
 - **Working capital:** negative, at −74 days.

@@ -12,7 +12,7 @@ Poonawalla Fincorp, promoted by Rising Sun Holdings (Cyrus Poonawalla group, 59.
 - Gold loans: 550 branches, 90 added in Q2; quarterly disbursements ₹1,066 cr vs ₹875 cr in Q1
 - New products such as consumer durables, CV and shopkeeper loans
 
-It sold its housing subsidiary in 2023. It positions itself as "AI-first", with its AI programme running as an operational governance engine.
+It sold its housing subsidiary in 2023. It describes an AI-led operating model (an "AI operating system" of reusable platforms with governance guardrails, per the Q2 call).
 
 ## Financial trend (consolidated, ₹ crore; Screener)
 | | FY22 | FY23 | FY24 | FY25 | FY26 | TTM |

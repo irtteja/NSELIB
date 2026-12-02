@@ -25,7 +25,7 @@ FY23 profit was inflated by ₹2,739 cr of other income, and FY25–FY26 by defe
 ## Balance sheet & quality
 - **Debt and cash:** borrowings were ₹673 cr in Sep 2026 against reserves of ₹7,526 cr. Management cited net worth of ₹10,277 cr and net cash of ₹2,048 cr.
 - **Cash conversion:** CFO was ₹1,202 cr in FY26 (PAT ₹3,163 cr) and ₹1,092 cr in FY25 (PAT ₹2,072 cr). Cash conversion is weak against reported PAT, partly because PAT includes non-cash DTA (inference).
-- **Returns:** ROCE was 10% in FY22, 21%, 20%, 25% and 34% in FY26. The 81% BSE ROE is flattered by a small equity base after years of losses (inference).
+- **Returns:** ROCE was 21% in FY22, then 20%, 25%, 33% and 34% in FY26. The 81% BSE ROE is flattered by a small equity base after years of losses (inference).
 - **Working capital:** working capital days were 84 in FY26, up from 16 in FY22. Management said working capital is higher because it is building inventory for H2.
 - **Finance cost:** interest rose to ₹506 cr TTM, from ₹164 cr in FY24.
 

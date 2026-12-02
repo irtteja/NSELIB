@@ -9,7 +9,7 @@ Divi's operates in three segments:
 - **Custom synthesis (CS):** APIs and intermediates for innovators. 12 of the top 20 big pharma companies have worked with Divi's for 10+ years.
 - **Nutraceuticals.**
 
-Recent growth drivers are peptide fragments, where Divi's is vertically integrated from building blocks to large fragments and is installing several 3,000-litre SPPS lines, plus CS programs moving into validation. The Unit 3 (Kakinada) plant is taking on backward integration. Segment revenue split was not disclosed in the sources read.
+Recent growth drivers are peptide fragments, where Divi's is vertically integrated from building blocks to large fragments and is installing several 3,000-litre SPPS lines, plus CS programs moving into validation. The Unit 3 (Kakinada) plant is taking on backward integration. Screener puts custom synthesis at about 62% of revenue (Sep 2026); a full segment split was not in the sources read.
 
 ## Financial trend (consolidated, ₹ crore)
 | | FY22 | FY23 | FY24 | FY25 | FY26 | TTM |
@@ -41,7 +41,7 @@ The FY22 peak reflected COVID-era demand, followed by a two-year downcycle (FY23
 - **Peptides/GLP-1:** several fragments are under validation. Additional multi-ton SPPS lines are being built, dedicated to customer programs. No commercial timeline was given.
 - **Capex:** about ₹2,000 cr a year "plus or minus 20%" continues. About ₹700 cr+ was capitalised in the quarter.
 - **Costs:** Middle East disruption and higher oil and gas prices are lifting input costs. Backward integration at Kakinada and a higher CS mix supported gross margin.
-- **Tone:** confident but guarded. As usual, no numerical revenue or margin guidance was given.
+- **Guidance/tone:** confident but guarded. Nilima Divi reiterated "double-digit growth" in revenue as the way forward (H1 was 17% in constant currency, per an analyst) but declined to raise the earlier 32–35% EBITDA margin guidance despite 40%+ margins in H1.
 
 ## Ownership (Sep 2026 vs Sep 2025)
 - Promoters: 51.87% (vs 51.88%).

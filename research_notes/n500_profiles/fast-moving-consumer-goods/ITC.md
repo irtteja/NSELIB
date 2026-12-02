@@ -31,7 +31,7 @@ ITC Hotels was demerged in FY25; the ₹17,803 cr of other income in FY25 reflec
 **Segments (standalone, media statement):**
 - **Cigarettes:** gross revenue ₹15,536 cr (+78%, reflecting the tax pass-through), net revenue -21% and segment results -27%.
 - **Non-cigarette segments:** revenue +18% and EBITDA +23%.
-- **FMCG–Others:** revenue +19% (17.3% like-for-like), a 14-quarter high. Segment EBITDA margin rose more than 50 bp YoY.
+- **FMCG–Others:** revenue +16% standalone (+19% consolidated, 17.3% like-for-like), a 14-quarter high. Segment EBITDA margin rose more than 50 bp YoY.
 - **Paper:** revenue +36% (LTL +10%) and PBIT +48%.
 - **Agri:** +12%.
 

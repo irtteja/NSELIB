@@ -56,7 +56,7 @@ It has subsidiaries in NBFC (Fedbank Financial Services) and an insurance JV. Th
 - No pledge.
 
 ## Valuation
-P/E 17.2 and P/B 2.9 are well above Federal Bank's historical book multiple. Screener shows book value of ₹173 at a price of ₹363 (about 2.1x on Screener's basis), so the batch P/B may use a different book. Among private peers in this batch, it is richer than IndusInd (24.9x P/E but 1.1x P/B, depressed earnings) and cheaper than AU SFB (23.5x / 4.6x) and IDFC First (24.9x / 2.0x on low ROE). The stock is up 46% over one year.
+P/E 17.2 and P/B 2.9 are well above Federal Bank's historical book multiple. Screener shows book value of ₹173 at a price of ₹363 (about 2.1x on Screener's basis), so the batch P/B may use a different book. Among private peers in this batch, it is richer on book than IndusInd (24.9x P/E but 1.1x P/B, depressed earnings) and IDFC First (24.9x / 2.0x on low ROE), though cheaper than both on P/E, and cheaper than AU SFB (23.5x / 4.6x) on both measures. The stock is up 46% over one year.
 
 ## Recent filings & events (Aug–Nov 2026)
 - 18 Aug / 17 Sep: board approved raising foreign-currency debt. A US$500 mn MTN programme was established on 18 Sep.

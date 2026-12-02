@@ -6,7 +6,7 @@
 ## Business
 Apollo makes truck/bus radial and bias tyres, passenger car radials (PCR), light-truck and farm tyres. It sells to OEMs and the replacement market under the Apollo and Vredestein brands. Indian plants are in Kochi, Vadodara, Chennai and Andhra Pradesh. Per Screener, it is #2 in TBR and top-3 in PCR in India.
 
-In Q2 FY27, India operations made ₹5,920 cr (+26% YoY) and Europe €157 mn (–12%). Europe is being restructured: the Enschede (Netherlands) plant is closing and manufacturing is moving to Hungary and India.
+In Q2 FY27, India operations made ₹5,920 cr (+26% YoY) and Europe €157 mn (–12%). Europe is being restructured: operations at the Enschede (Netherlands) plant stopped at the end of Q1 FY27, and TBR manufacturing has been relocated from Hungary to the Andhra Pradesh plant in India.
 
 ## Financial trend (consolidated, ₹ cr)
 | | FY22 | FY23 | FY24 | FY25 | FY26 | TTM |

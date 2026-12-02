@@ -32,7 +32,7 @@
 - **Debt-free:** borrowings of ₹2 cr. Investments are ₹397 cr and reserves ₹1,661 cr.
 - **Credit rating:** CRISIL AA-/Stable and A1+ reaffirmed (Sep-26).
 - **Cash conversion:** CFO/EBITDA was 80% in FY26, with CFO of ₹275 cr vs PAT of ₹230 cr. FCF was modest (₹74 cr) after CFCL capex.
-- **ROCE:** fell from about 60% (FY20–FY22) to 27% (FY26) as HALS capital ramps up.
+- **ROCE:** fell from about 60% (FY19–FY21) to 21% (FY26) as HALS capital ramps up.
 - **Working capital:** rising, at 110 days (157 inventory days).
 
 ## Q2 FY27 concall takeaways (transcript filed 5 Nov 2026)

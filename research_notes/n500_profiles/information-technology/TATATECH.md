@@ -31,7 +31,7 @@ Q2 FY27 revenue was $178 mn, of which services were $142 mn. It has a JV with BM
 - **Returns:** ROCE fell from 28% (FY23–24) to 21% (FY26).
 - **Working capital:** 33 days, with debtor days of 79.
 - **One-offs:** Q3 FY26 PAT of just ₹7 cr (other income −₹125 cr, 71% tax).
-- **Payout:** rising, 70% in FY26.
+- **Payout:** rising, 87% in FY26 (70% in FY25).
 
 ## Q2 FY27 concall takeaways (call 14 Oct 2026; transcript filed 19 Oct 2026)
 - **Outlook:** management is "confident in maintaining strong double-digit growth for FY27". Ramps of large programmes are weighted to H2.

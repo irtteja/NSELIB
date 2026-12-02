@@ -45,7 +45,7 @@ On a standalone basis, revenue was ₹5,026 cr (+20.3%) and EBITDA ₹606 cr (+5
 ## Q2 FY27 concall takeaways (5 Nov 2026; transcript filed 10 Nov)
 - **Demand:** "held up well across our addressable markets". GST cuts supported automotive demand, and festive buying added further support.
 - **Costs:** inflation from crude, plus rupee weakness, meant "softer lead" and antimony benefits "could not be fully realized". Calibrated price increases and volume drove margin expansion.
-- **Lithium-ion:** 6 GWh is commissioned, and the focus is on stabilising lines, lifting yields and ramping revenue. LFP 2W cells are already being produced. Validations with 2W OEMs and telecom operators are ongoing, with OEM and telecom approvals expected "in the near term". BESS cells await policy clarity (inference from Q&A).
+- **Lithium-ion:** 6 GWh is commissioned, and the focus is on stabilising lines, lifting yields and ramping revenue. 102 Ah LFP cells are already being produced (with telecom operators for validation and used in Exide's own e-rickshaw packs). NMC cells are in lifecycle testing with leading 2W OEMs, and OEM and telecom approvals are expected "in the near term". BESS cell manufacturing awaits clarity on the PLI scheme.
 - **Outlook:** OEM growth should flow into aftermarket demand in two to three years. The solar and infrastructure push should drive stationary storage.
 
 ## Ownership (Sep 2026 vs Sep 2025)

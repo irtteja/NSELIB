@@ -33,7 +33,7 @@ FY25 PAT includes elevated other income of ₹703 cr, with ₹473 cr in Q4 FY25 
 - **Cash flow:**
   - FY26 CFO was ₹1,558 cr vs PAT of ₹1,898 cr (CFO/EBITDA 71%). FY26 FCF was only ₹22 cr after Kakinada capex.
   - Subsidy outstanding was ₹3,535 cr at Sep-26, and the government is paying promptly: ₹3,086 cr received in Q2.
-- **ROCE:** fell from 38% in FY24 to 23% in FY26.
+- **ROCE:** fell from 38% in FY23 to 22% in FY26.
 - **Costs:** depreciation has doubled since FY24 (₹666 cr TTM) as new plants are capitalised.
 
 ## Q2 FY27 concall takeaways (transcript filed 18 Nov 2026)

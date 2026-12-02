@@ -35,7 +35,7 @@ Deposits were about ₹1.73 lakh cr, with CASA at 26.7% and retail deposits at 7
 
 ## Balance sheet & quality
 - **Capital:** net worth is about ₹26,142 cr. Borrowings fell to ₹10,008 cr as costly borrowings were swapped for short-tenure bulk deposits. The net CD ratio is 89.5%.
-- **Asset quality:** gross slippages were ₹1,125 cr in Q2 (EEB ₹655 cr) and recoveries/upgrades ₹1,529 cr. EEB collection efficiency rose to 99.3% from 98.9%, and the EEB DPD pool fell to 2.9% from 3.5%. PCR is 71.2% (about 87% including technical write-offs). Credit cost is 1.8%.
+- **Asset quality:** gross slippages were ₹1,125 cr in Q2 (EEB ₹655 cr) and recoveries/upgrades ₹481 cr; write-offs were about ₹607 cr. EEB collection efficiency rose to 99.3% from 98.9%, and the EEB DPD pool fell to 2.9% from 3.5% (₹1,529 cr vs ₹1,842 cr). PCR is 71.2% (74.3% including provisions against SRs; about 87% including technical write-offs). Credit cost is 1.8%.
 - **Returns:** ROE (Screener) was 11–12% in FY24–FY25 and fell in FY26. Other income (₹705 cr in Q2) is essential to profit, given negative financing profit after provisions.
 
 ## Q2 FY27 concall takeaways (28 Oct 2026; transcript filed 3 Nov, https://www.bseindia.com/xml-data/corpfiling/AttachLive/0c68a567-ac8b-4b7d-b3f9-13cdb199f643.pdf)
@@ -43,7 +43,7 @@ Deposits were about ₹1.73 lakh cr, with CASA at 26.7% and retail deposits at 7
 - **Diversification:** the non-EEB book grew about 20% YoY. Secured loans are 57.3% of advances (vs 54.9%), driven by CVs, housing and wholesale.
 - **Liabilities:** retail TDs grew about 17%, but CASA grew only 4.3% and SA balances moderated. Bulk deposits are for liquidity, not a structural growth source.
 - **Margins and profitability:** NIM held at about 6.1% despite the secured mix shift. Net total income was ₹3,655 cr (+17%).
-- **Tone:** management called Q2 a quarter of "balanced and steady progress". No explicit numeric FY27 guidance was found in the remarks read.
+- **Tone:** management called Q2 a quarter of "balanced and steady progress". Guidance was reiterated: Q4 FY27 exit ROA of 1.2–1.4% (1.2% already reached), NIM of 6.1–6.2%, opex/assets of about 4.2%, credit cost possibly easing to about 1.7%, and a medium-term ROA aspiration of 1.6–1.8%.
 
 ## Ownership (Sep 2026 vs Sep 2025)
 - Promoters (Bandhan Financial Holdings): 37.00% (vs 40.29%).

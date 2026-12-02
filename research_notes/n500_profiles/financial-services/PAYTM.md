@@ -27,7 +27,7 @@ Merchant loans use a default loss guarantee (DLG) model in some cases. Consumer 
 - Operating profit: ₹267 cr vs ₹140 cr. OPM rose to 10% from 7%.
 - PAT: ₹225 cr vs ₹21 cr. The year-ago quarter was depressed.
 
-The FY25 dip reflects the RBI action on Paytm Payments Bank in 2024. FY25 PAT also included one-off other income of ₹1,551 cr.
+The FY25 dip reflects the RBI action on Paytm Payments Bank in 2024. FY25 PAT also included other income of ₹1,551 cr, almost all of it (₹1,524 cr) a one-off booked in Q2 FY25.
 
 ## Balance sheet & quality
 - Effectively debt-free: borrowings are ₹256 cr against reserves of ₹16,540 cr. Investments plus other assets of about ₹23,300 cr include a large cash and treasury pile (inference; Screener does not split it out).

@@ -36,7 +36,7 @@ It is the largest Indian IT peer by revenue, with ₹2.83 lakh cr TTM. It is bui
 - **Returns:** ROCE has risen steadily, from 54% in FY22 to 65% in FY25 and 63% in FY26.
 - **Working capital:** working-capital days are 38 and debtor days have crept up to 93 (FY26). DSO was 74 days in Q2.
 - **Other income:** swung negative in Q2–Q3 FY26 (−₹268 cr and −₹2,273 cr), which depressed FY26 other income to −₹124 cr.
-- **Payout:** dividend payout of 94% in FY26.
+- **Payout:** dividend payout of 81% in FY26 (94% in FY25).
 
 ## Q2 FY27 concall takeaways (call 8 Oct 2026; transcript filed 14 Oct 2026)
 - **Demand:** management said demand "has not materially changed" from last quarter, and discretionary programmes remain under scrutiny. BFSI grew 2.5% QoQ in constant currency. Manufacturing and Technology & Services each grew 3.1%. Consumer Business fell 0.7%.

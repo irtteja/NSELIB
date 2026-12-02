@@ -40,7 +40,7 @@ At the global level, Honeywell has been separating its aerospace and automation 
 ## Q2 FY27 concall takeaways
 The company does not hold earnings calls: no transcript, investor presentation or analyst-meet filing appears for Aug–Nov 2026, which is typical of this MNC subsidiary. The points below come from the results:
 - **Growth:** revenue growth remained in single digits (+6.5% YoY in Q2), but the run-rate is now about ₹1,200 cr a quarter, against about ₹1,150 cr a year ago.
-- **Margins:** Q2 OPM was 13%, up YoY but down from 16% in Mar 2026 and 14% in Jun 2026. Margins have been range-bound at 13–16% for five quarters.
+- **Margins:** Q2 OPM was 13%, up YoY but down from 16% in Mar 2026 and 14% in Jun 2026. Margins have been range-bound at 13–16% for four quarters (11% in Sep 2025).
 - **Orders and guidance:** no order-book or guidance disclosures are made.
 - Results (27 Oct 2026): https://www.bseindia.com/xml-data/corpfiling/AttachLive/37ef7e0c-302d-41ad-8507-ac8456810240.pdf
 

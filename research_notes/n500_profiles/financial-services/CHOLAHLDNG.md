@@ -29,7 +29,7 @@ Murugappa promoters hold 46.39%.
 ## Balance sheet & quality
 - **Standalone:** practically debt-free (outside liabilities ₹4 cr). Owned funds are ₹1,384 cr. Adjusted net worth under the CIC rules is ₹32,403 cr, which is above the market cap. That points to a large holdco discount to the look-through value of the CIFCL stake (inference).
 - **Consolidated:** borrowings of ₹2,31,241 cr sit almost entirely in CIFCL, so the leverage is CIFCL's. CFO is structurally negative (−₹30,033 cr in FY26) on loan growth.
-- **Returns:** consolidated ROE (Screener) was 19–20% in FY25–FY26. The batch ROE of 5.6% reflects the standalone holdco.
+- **Returns:** consolidated ROE (Screener) was 19% in FY25 and 17% in FY26 (20% in FY24). The batch ROE of 5.6% reflects the standalone holdco.
 - **Insurance:** Chola MS's H1 ROE was 2.3% against 6.4% a year earlier, a drag on the group.
 
 ## Q2 FY27 concall takeaways

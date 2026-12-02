@@ -27,7 +27,7 @@ BSE is the promoter, with 15%. The BO account base was 19.34 crore at end-Sep 20
 ## Balance sheet & quality
 - **Net cash:** borrowings are nil (₹2 cr). Investments were ₹1,799 cr against net worth of about ₹1,984 cr.
 - **Cash conversion:** strong. FY26 CFO was ₹467 cr against PAT of ₹455 cr, and CFO/EBITDA was above 100% in each of the last 6 years.
-- **Returns:** ROCE was 42% in FY26 and 40% in FY25.
+- **Returns:** ROCE was 32% in FY26, down from 42% in FY25 and 40% in FY24.
 - **Other income:** ₹106 cr TTM, about 16% of PBT, from treasury on float and investments. It is a meaningful contributor.
 - **Costs:** costs are rising faster than in the past (expenses +23% in FY26). Management says technology spend (+38–39% YoY in Q2) will continue.
 
@@ -55,7 +55,7 @@ P/E is 60.3. Screener gives no P/B or 5-year median P/E. Net worth of about ₹1
 - ~31 Oct: Q2 FY27 results and earnings call. Q2 account additions were 75 lakh.
 
 ## Bull case / Risks / What to watch
-- **Bull:** a structural rise in demat penetration, IPO and corporate-action activity, and growing KYC/e-sign data businesses. The model is a net-cash duopoly with ROCE above 40%.
+- **Bull:** a structural rise in demat penetration, IPO and corporate-action activity, and growing KYC/e-sign data businesses. The model is a net-cash duopoly with ROCE of 30–40%+ (32% in FY26).
 - **Risks:** SEBI or market-infrastructure fee cuts (data rack rates already cut), a slowdown in F&O and retail activity, rising tech and regulatory costs, and a rich multiple.
 - **Watch:** monthly BO account additions, the IPO pipeline in H2, CVL margins, and any SEBI tariff review.
 

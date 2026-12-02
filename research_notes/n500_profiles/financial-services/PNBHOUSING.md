@@ -32,7 +32,7 @@ It also runs a small corporate/developer book (₹360 cr disbursed in Q2) and ha
 ## Balance sheet & quality
 - **Leverage:** borrowings of ₹79,597 cr against net worth of about ₹20,249 cr give debt/equity of about 3.9x (inference). That is low for an HFC, after the FY24 rights issue: equity capital rose from 169 to 260.
 - **Asset quality:** GNPA 0.91% and NNPA 0.55%. Q2 credit cost was −19 bp because of recoveries from the retail written-off pool, which flatters current earnings (inference).
-- **Cash flow:** CFO has been negative since FY23 as the book grows. ROE (Screener) was 12% in FY25 and FY26.
+- **Cash flow:** CFO has been negative since FY23 as the book grows. ROE (Screener) was 12% in FY24–FY25 and 13% in FY26.
 - **Other:** other income is negligible. A corrigendum to the Q2 capital-adequacy disclosure was filed on 19 Nov.
 
 ## Q2 FY27 concall takeaways (28 Oct 2026; transcript filed 2 Nov, https://www.bseindia.com/xml-data/corpfiling/AttachLive/387bef8c-3b03-4bd7-9d45-8ed7c76cc2e0.pdf)

@@ -13,7 +13,7 @@
   - rail: ₹157 cr (16%)
   - distribution: ₹149 cr (15%)
 
-## Financial trend (consolidated, ₹ cr)
+## Financial trend (₹ cr; Screener shows standalone for FY22–FY24 and consolidated from FY25)
 | | FY22 | FY23 | FY24 | FY25 | FY26 | TTM |
 |---|---|---|---|---|---|---|
 | Revenue | 2,203 | 2,807 | 2,910 | 3,197 | 3,478 | 3,799 |
@@ -36,7 +36,7 @@
 - **Debt:** debt-free, with borrowings of ₹14 cr (mostly leases, by inference) and reserves of ₹3,060 cr.
 - **Cash conversion:** strong. CFO was ₹446 cr in FY26 against PAT of ₹415 cr; Screener puts operating-profit-to-cash conversion at 82–93% in FY23–FY26.
 - **Capex:** the Bharuch capex cycle pushed FCF down to ₹25 cr in FY25. FCF recovered to ₹149 cr in FY26.
-- **Returns:** ROCE fell from 29% in FY23 to 19% in FY26, as new capacity (fixed assets ₹1,446 cr against ₹810 cr) is not yet fully utilised.
+- **Returns:** ROCE fell from 28% in FY23 to 19% in FY26 (Screener shows no FY25 figure), as new capacity (fixed assets ₹1,446 cr against ₹810 cr) is not yet fully utilised.
 - **Working capital:** stable at about 110 days.
 - **Other income:** modest at ₹30 cr in FY26.
 
@@ -52,7 +52,7 @@
 
 ## Ownership
 In Sep 2026:
-- Promoters: 51.05%, unchanged over the last 6 quarters. Screener's yearly history shows the stake reduced in steps from 67.80%.
+- Promoters: 51.05%, unchanged over the last 6 quarters. Screener's yearly history shows the stake reduced in steps from 75.00% (Mar 2017) via 67.80% and 57.70%.
 - DIIs: 30.73%, against 29.72% in Sep 2025.
 - FIIs: 6.91%, against 7.39%.
 - Public: 11.29%.

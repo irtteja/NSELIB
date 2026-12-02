@@ -43,12 +43,14 @@ TTM includes four months of Molycop and acquisition costs, so it is not comparab
 - **End markets:** copper about US$14,500/t and gold US$4,000–4,100/oz support mill throughput. Grasberg is at about 67% of normal throughput, with recovery seen by end-CY2027.
 
 ## Ownership
-| | Sep 2025 | Mar 2026 | Jun 2026 | Sep 2026 |
+| | Sep 2025 | Mar 2026 | Sep 2026 | Oct 2026 |
 |---|---|---|---|---|
-| Promoters | 67.27% | 67.51% | 67.51% | 67.08% |
-| FIIs | 1.48% | 2.80% | 2.86% | 2.68% |
-| DIIs | 18.63% | 18.68% | 17.15% | 16.87% |
-| Public | 12.63% | 11.02% | 12.49% | 13.36% |
+| Promoters | 74.80% | 67.51% | 67.51% | 67.08% |
+| FIIs | 1.87% | 2.14% | 2.86% | 2.68% |
+| DIIs | 10.74% | 18.97% | 17.15% | 16.87% |
+| Public | 12.58% | 11.38% | 12.49% | 13.36% |
+
+Oct 2026 is Screener's post-preferential-allotment column.
 
 - **Preferential issue:** 4,78,435 shares allotted to an investor entity at ₹1,994 on 15 Oct 2026 (₹95.4 cr), after an FY26 equity raise (reserves rose from ₹1,330 cr to ₹3,332 cr).
 - **Pledge:** none shown.

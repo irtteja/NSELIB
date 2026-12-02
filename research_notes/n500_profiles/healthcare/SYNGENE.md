@@ -31,9 +31,9 @@ Syngene is India's first CRO and now an integrated discovery, development and ma
 
 ## Balance sheet & quality
 - **Net cash:** ₹1,392 cr (management). Borrowings of ₹507 cr are more than covered by cash and investments.
-- **Cash conversion:** CFO was ₹915 cr in FY26 vs PAT of ₹317 cr (CFO/EBITDA 123%), and FCF was ₹547 cr.
+- **Cash conversion:** CFO was ₹915 cr in FY26 vs PAT of ₹317 cr (CFO/EBITDA 107%, vs 123% in FY25), and FCF was ₹547 cr.
 - **Working capital:** negative (-68 days).
-- **ROCE:** steady but low, 13–15% over FY22–FY26, and lower on TTM earnings.
+- **ROCE:** low, 13–15% over FY22–FY25, falling to 10% in FY26, and lower on TTM earnings.
 - **Forex hedges:** forward contracts tied to a large dedicated customer contract run until FY28. Management says "we will see similar level of hedge losses in the second half".
 - **Capex:** H1 FY27 was about ₹200 cr.
 

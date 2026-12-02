@@ -37,7 +37,7 @@ CCL makes spray-dried (SD) and freeze-dried (FD) instant coffee for private-labe
 - **Order book:** Q3–Q4 orders "look robust". Customers typically contract around the Vietnam crop (Nov–Dec) and the Brazil crop (Jun–Jul).
 - **Green coffee:** range-bound at about US$3,400–3,800/t. Lower prices reduce reported revenue but not per-kg EBITDA.
 - **Margins:** per-kg EBITDA gains from an FD/SD mix shift are now "in the base", so EBITDA will move roughly with volumes from here. Some price increases were taken for energy costs.
-- **Capacity:** utilisation could approach 85–90% by FY28. Any new capex of about ₹500 cr scale is fundable "without any issue".
+- **Capacity:** an analyst estimated utilisation could approach 85–90% by FY28; management said expansion is typically initiated at 80–85%. A new expansion would cost around the ₹500 cr of the last one (plus inflation), and management said funding it would not be "of any issue at all", largely from internal accruals.
 
 ## Ownership (Sep 2026 vs Sep 2025)
 | | Sep 2026 | Sep 2025 |

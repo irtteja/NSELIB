@@ -32,11 +32,11 @@ The strategy is an integrated "ammonia to amines and propylene to polycarbonate"
   - FY26 CFO was ₹539 cr vs PAT of ₹551 cr.
   - FCF was negative in FY25–FY26 (–₹658 cr in FY26).
   - Fixed assets rose to ₹4,237 cr as CWIP was capitalised.
-- **ROCE:** fell from 44% (FY23) to 16% (FY26) and should rebound on FY27 earnings (inference).
+- **ROCE:** fell from 44% (FY22) to 11% (FY26) and should rebound on FY27 earnings (inference).
 
 ## Q2 FY27 concall takeaways (call 30 Oct 2026; transcript filed 4 Nov)
 - **Record quarter:** management called it the "Best Ever Performance." Phenolics assets ran at or above rated capacity, helped by disruption to international supply chains and higher landed import costs.
-- **Cycle debate:** the Vice Chairman and MD pushed back on calling phenolics a "commodity." Analysts flagged new domestic phenol and acetone capacity as a risk to spreads.
+- **Cycle debate:** Deputy MD Maulik Mehta pushed back on calling phenolics a "commodity." Analysts flagged new domestic phenol and acetone capacity as a risk to spreads.
 - **Capacity ramp-ups:**
   - Nitric acid, MIBK/MIBC and derivatives are ramping up.
   - Deepak Chem Tech commissioned chlorination, photohalogenation and specialty plants at Dahej (about ₹300 cr).

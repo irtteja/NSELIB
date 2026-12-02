@@ -6,7 +6,7 @@
 ## Business
 UCO Bank is a mid-sized public-sector bank with a strong presence in eastern India. Deposits were ₹3,49,590 cr at Sep-26.
 - **Segment revenue (Q3 FY26, Screener):** corporate banking about 37%, retail about 36%, treasury about 27%.
-- **Loan mix:** management targets a RAM (retail, agri, MSME) share of 62–65% of advances.
+- **Loan mix:** management's guided RAM (retail, agri, MSME) share of 62–65% of advances was crossed (above 65%) in Q2, and it intends to hold about 65%.
 - **Leadership:** the MD & CEO post has been held on additional charge, extended in Aug-26.
 
 ## Financial trend (standalone, ₹ crore; Screener)
@@ -33,11 +33,11 @@ Q1 FY27 had a 75% tax rate, with PBT of ₹2,575 cr boosted by a ₹785 cr one-o
 - **Asset quality:** PCR including technical write-offs is 98.36%. Q2 slippage ratio was 0.85%, guided below 1%; the slippage amount was ₹549 cr vs ₹629 cr a year ago.
 - **ECL:** management estimates ECL needs of about ₹3,200 cr at the 1 Apr 2027 transition and says about 70% is already covered.
 - **Earnings mix:** other income (₹888 cr in Q2) remains a big share of PBT. Written-off recoveries normalised to about ₹300 cr per quarter.
-- **Cash flow and returns:** FY26 CFO was −₹10,584 cr, which is not meaningful for a bank. Screener ROE was 6–8% over FY24–FY26.
+- **Cash flow and returns:** FY26 CFO was −₹10,584 cr, which is not meaningful for a bank. Screener ROE was 6–9% over FY24–FY26 (6%, 8%, 9%).
 
 ## Q2 FY27 concall takeaways (16 Oct 2026; transcript filed 16 Oct, https://www.bseindia.com/xml-data/corpfiling/AttachLive/1a1a280e-1eae-4304-9189-81732fc997af.pdf)
 - **Growth beat:** advances grew 24.7% YoY against 12–14% guidance, and deposits 14%+ against 10–12%. Management will try to keep growth "more than the guidance". CASA is the only metric behind target.
-- **NIM:** held at 3% global. Management says loan repricing after the RBI repo hike will "more or less compensate" for treasury losses as yields harden.
+- **NIM:** held at 3% global, above the 2.80–2.90% guidance. Management says loan repricing after the RBI repo hike will "more or less compensate" for treasury losses as yields harden.
 - **Treasury:** profitability is under pressure from rising bond yields, but the FVTPL book is small.
 - **Recoveries:** written-off recoveries of about ₹300 cr per quarter are the normalised run-rate, now that one-off large recoveries are done.
 - **Slippages:** a seasonal uptick (agri dues in September), but lower YoY. SMA is disclosed only for accounts of ₹1 cr and above.

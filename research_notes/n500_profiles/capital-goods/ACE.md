@@ -30,8 +30,8 @@
 ## Balance sheet & quality
 - **Debt and cash:** net cash by inference, with sizeable treasury other income. Borrowings rose to ₹151 cr in Sep 2026 from ₹8 cr in Mar 2026, against reserves of ₹2,249 cr; management linked part of the working-capital movement to defence material procurement.
 - **Cash conversion:** strong. CFO exceeded PAT in FY23–FY26 (FY26 CFO ₹417 cr against PAT of ₹415 cr). FCF was ₹330 cr.
-- **Working capital:** negative, at −21 days in FY26, thanks to dealer advances and payables.
-- **Returns:** ROCE was 40% in FY26 and 42% in FY25.
+- **Working capital:** negative, at −26 days in FY26 (−21 in FY25), thanks to dealer advances and payables.
+- **Returns:** ROCE was 32% in FY26, against 40% in FY25 and 42% in FY24.
 - **Other income:** ₹180 cr TTM, including the ₹50 cr one-off, so the TTM P/E flatters (inference).
 
 ## Q2 FY27 concall takeaways (call held 13 Nov 2026)

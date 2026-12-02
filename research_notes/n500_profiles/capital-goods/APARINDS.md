@@ -9,7 +9,7 @@ Apar has three segments:
 - **Transformer and specialty oils (TSO):** transformer oils, automotive lubricants and industrial oils.
 - **Power and telecom cables:** Q2 revenue was ₹1,875 cr, and copper is now about 30% of the cable mix.
 
-Exports were about 27.8% of H1 FY27 revenue. On 30 Oct its wholly-owned subsidiary Petroleum Specialities Pte agreed to buy 70% of Hebei Jinghuan Cable Co. (China), with a call option on the remaining 30%. Policy tailwinds include a CEA rule setting 10–15% thermal margin limits for transmission lines, which should speed up reconductoring with HTLS conductors (management).
+Exports were about 27.6% of H1 FY27 revenue. On 30 Oct its wholly-owned subsidiary Petroleum Specialities Pte agreed to buy 70% of Hebei Jinghuan Cable Co. (China), with a call option on the remaining 30%. Policy tailwinds include a CEA rule setting 10–15% thermal margin limits for transmission lines, which should speed up reconductoring with HTLS conductors (management).
 
 ## Financial trend (consolidated, ₹ cr)
 | | FY22 | FY23 | FY24 | FY25 | FY26 | TTM |

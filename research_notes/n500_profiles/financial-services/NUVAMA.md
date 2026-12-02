@@ -28,7 +28,7 @@ There is also an alternatives AMC (private markets, commercial real estate and p
 ## Balance sheet & quality
 - **Leverage:** borrowings rose to ₹13,248 cr (Sep-26) from ₹7,839 cr (Mar-25) against net worth of about ₹4,553 cr, about 2.9x (inference). The debt mostly funds the LAS/MTF book and the clearing business.
 - **Cash flow:** CFO has been negative every year (FY26 −₹3,014 cr) because lending and margin balances sit in operating cash flow. PAT conversion is not meaningful.
-- **Returns and other income:** ROCE improved to 20% in FY26 from 12% in FY24. Other income is negligible since FY23.
+- **Returns and other income:** ROCE was 18% in FY26 (20% in FY25), up from 12% in FY23. Other income is negligible since FY23.
 - **Capital allocation:** in November the board approved up to ₹400 cr equity in Nuvama Wealth Finance and ₹300 cr in Nuvama Wealth & Investment to fund growth. The dividend payout is about 50%.
 
 ## Q2 FY27 concall takeaways (call early Nov 2026; transcript filed 13 Nov, https://www.bseindia.com/xml-data/corpfiling/AttachLive/221f2d26-3ebb-456a-83a6-af329b57f90e.pdf)

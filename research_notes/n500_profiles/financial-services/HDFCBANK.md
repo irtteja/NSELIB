@@ -31,7 +31,7 @@ FY24 is the first year after the merger, which is why interest earned and other 
 - **Growth:** retail disbursements topped ₹90,000 cr in Q2, up from ₹76,000 cr in Q1. Retail ex-agri loans grew 11.2% YoY, up from 7.4% in March. MSME/mid-market grew 23.5% YoY, helped by ₹41,000 cr of ECLGS 5.0 disbursals.
 - **Margins:** NIM fell to 3.32%. The CFO expects margins to be "neutral to positive" from here, with a repo-rate hike cycle now under way.
 - **Asset quality:** slippages improved YoY across portfolios, not just through mix. The agri GNPA was steady despite an uneven monsoon.
-- **Leadership:** the outgoing CEO handed over to Anup Bagchi. Bagchi plans to engage regulators and stakeholders and set out his strategy within "a month's time or so". The focus is on cutting reliance on high-cost non-retail liabilities.
+- **Leadership:** the outgoing CEO handed over to Anup Bagchi. Bagchi plans to engage regulators and stakeholders first; Jagdishan said Bagchi would set out his strategy in "probably a month's time or so". The focus is on cutting reliance on high-cost non-retail liabilities.
 - **Tone:** confident on operating metrics (savings accounts per branch +19% QoQ) but candid that large one-off deposit outflows are masking retail deposit momentum.
 
 ## Ownership

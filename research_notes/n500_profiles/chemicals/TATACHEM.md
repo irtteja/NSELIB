@@ -35,7 +35,7 @@ The FY26 loss reflects a ₹1,760 cr negative other-income/exceptional item in Q
 - **Debt:** net debt excluding leases was ₹6,127 cr (Sep-26). Gross borrowings were ₹7,762 cr vs reserves of ₹21,668 cr.
 - **Investments:** ₹9,482 cr, largely the Tata group stake, including Tata Sons shares (inference).
 - **Cash conversion:** FY26 CFO was ₹1,269 cr, still positive despite the accounting loss.
-- **ROCE:** 4% in FY26.
+- **ROCE:** 3% in FY26.
 - **Costs:** interest of about ₹600 cr and depreciation of ₹1,323 cr TTM exceed EBITDA, so the P&L is under severe pressure.
 
 ## Q2 FY27 concall takeaways (transcript filed 11 Nov 2026)

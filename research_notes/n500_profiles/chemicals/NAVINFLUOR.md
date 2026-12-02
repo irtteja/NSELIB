@@ -30,9 +30,9 @@ Advanced materials for data centres, electronics, semiconductors and defence are
 - **Leverage:** borrowings were ₹1,248 cr (Sep-26) vs reserves of ₹4,452 cr and investments of ₹1,278 cr, so the company is close to net-debt neutral (inference). Equity was raised in FY26: reserves rose from ₹2,616 cr to ₹3,964 cr.
 - **Cash conversion:** FY26 CFO was ₹894 cr vs PAT of ₹664 cr, with CFO/EBITDA at 97%. FCF was ₹404 cr.
 - **Working capital:** net operating working capital was 72 days (company), within its framework.
-- **ROCE:** Screener's annual ROCE shows 11% for FY25–FY26. Its headline current ROCE is 21%, with ROE at 19.8%. Returns are recovering as the ₹3,000+ cr asset base fills.
+- **ROCE:** Screener's annual ROCE was 11% in FY24–FY25 and recovered to 21% in FY26 (also the headline figure), with ROE at 19.8%. Returns are recovering as the ₹3,000+ cr asset base fills.
 
-## Q2 FY27 concall takeaways (call ~30 Oct 2026; transcript filed 6 Nov)
+## Q2 FY27 concall takeaways (call 30 Oct 2026; transcript filed 6 Nov)
 - **HPP:**
   - HFC pricing is "firm," with sequential realisation gains.
   - Utilisation of the new AHF plant is improving.

@@ -27,7 +27,7 @@ Intellect builds software and AI platforms for banks, insurers, wealth managers,
 - **Working capital:** debtor days are high, at 82 (FY26). Receivable days excluding contractually-not-due amounts were 111 in Q2.
 - **Returns:** ROCE fell from 25% (FY22) to 16% (FY26).
 - **AI spend and ESOPs:** more than ₹100 cr of LTM AI investment is expensed. Adjusted EBITDA excluding stock compensation was ₹802 cr (LTM).
-- **Payout:** 29%.
+- **Payout:** 28% in FY26 (29% in FY25).
 
 ## Q2 FY27 concall takeaways (call 30 Oct 2026; transcript filed 6 Nov 2026)
 - **Deals:** 21 wins, of which 7 were AI-led and 9 came from the Americas and Europe. Eight "destiny" deals closed (15 in H1). Newer wins pair upfront licences with multi-year subscriptions.

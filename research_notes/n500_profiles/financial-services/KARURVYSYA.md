@@ -17,7 +17,7 @@ KVB is a mid-sized private bank with 929 branches (Oct-26), concentrated in Sout
 | Financing profit (Screener) | 281 | 384 | 551 | 875 | 1,363 | 1,938 |
 | Net profit | 673 | 1,106 | 1,605 | 1,942 | 2,510 | 2,959 |
 | EPS (₹) | 7.01 | 11.49 | 16.63 | 20.10 | 25.97 | 30.61 |
-| GNPA % (quarter-end) | n/a | n/a | n/a | n/a | 0.71 (Dec-25) | 0.69 (Sep-26) |
+| GNPA % (quarter-end) | n/a | n/a | 1.40 | 0.76 | 0.75 | 0.69 (Sep-26) |
 
 *TTM is the sum of the last four quarters (Dec-25 to Sep-26), computed from Screener's quarterly table. Screener's ROE: 9% FY22, 14% FY23, 17% FY24, 18% FY25, 19% FY26.
 
@@ -31,7 +31,7 @@ KVB is a mid-sized private bank with 929 branches (Oct-26), concentrated in Sout
 ## Balance sheet & quality
 - **Funding:** deposits of ₹1,28,123 cr fund the book. Borrowings are just ₹2,321 cr, and net worth is about ₹15,393 cr. Retail term deposits are about 73% of TDs.
 - **Credit costs:** annualised credit cost was 0.43%, including ₹25 cr of floating provisions. Slippages were ₹123 cr (0.44% annualised) and SMA-30+ was 0.22%. Total provisions are 1.65% of advances, which management says covers the ECL transition.
-- **Earnings mix:** other income (₹435 cr in Q2) is about 36% of PBT (inference), a material but stable contributor. CFO is not meaningful for banks.
+- **Earnings mix:** other income (₹435 cr in Q2) is about 42% of PBT (inference), a material but stable contributor. CFO is not meaningful for banks.
 - **Profitability:** ROA was 2.1% in Q2, guided above 2% for FY27.
 
 ## Q2 FY27 concall takeaways (15 Oct 2026; transcript filed 17–19 Oct, https://www.bseindia.com/xml-data/corpfiling/AttachLive/3C68947C-2C10-40EF-9CC6-3368A760F8CE-082649.pdf)

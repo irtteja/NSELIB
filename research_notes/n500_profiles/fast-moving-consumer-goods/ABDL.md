@@ -35,7 +35,7 @@ ABD is India's second-largest spirits company by volume, with 31 brands.
 
 ## Balance sheet & quality
 - **Debt:** borrowings rose to ₹1,394 cr (Sep 2026) from ₹905 cr (FY25) to fund backward-integration capex (CWIP ₹330 cr). Reserves are ₹1,586 cr (gross D/E about 0.85).
-- **Leverage threshold:** management acknowledged net debt/EBITDA "exceeded 2x threshold we have set".
+- **Leverage threshold:** an analyst noted net debt/EBITDA "exceeded 2x threshold we have set" this quarter. Management pointed to H1 FY27 operating cash flow of ₹269 cr (vs ₹147 cr) and said the metrics should fall back in line once the capex starts paying off.
 - **Cash conversion:** weak. FY26 CFO of ₹362 cr with FCF of only ₹16 cr; FY25 CFO was -₹678 cr. Debtor days are 168 and working capital 55 days.
 - **Interest:** about ₹134 cr a year, a heavy drag on PBT.
 - **Rating:** Ind-Ra upgraded ABD to IND AA- from IND A (Aug 2026).

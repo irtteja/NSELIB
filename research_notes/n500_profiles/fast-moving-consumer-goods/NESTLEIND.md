@@ -46,7 +46,7 @@ Nestle India did not host a Q2 earnings call. The only transcript filed is from 
 - **Channels:** quick commerce leads e-commerce; general trade delivered double-digit growth.
 - **Costs:** the company is focusing on productivity and efficiencies "to mitigate commodity cost pressures".
 - **August meet:**
-  - FY26 volume growth was close to 11%, against a 5-year CAGR of about 4.2%.
+  - FY26 volume growth was close to 11% (an analyst's figure, not disputed), against a 5-year volume CAGR of about 4.2% cited by management.
   - The GST cut was described as a tailwind, executed with packs re-priced across outlets.
   - Management signalled it intends to hold margins through efficiency programmes rather than flexing price.
 

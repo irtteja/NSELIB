@@ -21,7 +21,7 @@ India's non-fossil capacity was 308 GW in Sep-26, against a target of 500 GW by 
 | Financing margin % | 29% | 33% | 35% | 32% | 29% | 28% |
 | Net profit | 634 | 865 | 1,252 | 1,699 | 1,873 | 1,969 |
 | EPS (₹) | 2.77 | 3.78 | 4.66 | 6.32 | 6.67 | 7.00 |
-| GNPA / NNPA % | n/a | n/a | n/a | n/a | n/a | 3.75% / 1.22% (Jun-26) |
+| GNPA / NNPA % | n/a | n/a | n/a | n/a | n/a | 3.57% / 1.08% (Sep-26) |
 
 **Q2 FY27 vs Q2 FY26 (consolidated, Screener):**
 - Total income: ₹2,346 cr vs ₹2,057 cr (+14%)
@@ -36,9 +36,9 @@ India's non-fossil capacity was 308 GW in Sep-26, against a target of 500 GW by 
 - H1 EPS: ₹3.17 (₹2.88)
 
 ## Balance sheet & quality
-- Debt/equity is 5.64x. Borrowings are ₹80,940 cr against net worth of ₹14,340 cr.
+- Debt/equity is 5.64x (presentation). Borrowings are ₹80,940 cr against net worth of ₹14,340 cr (consolidated, Sep-26).
 - CRAR fell to 19.83% from 20.59% in March, which is driving the QIP.
-- GNPA was 3.75% and NNPA 1.22% (Screener, Jun-26), improved from 4.13% / 2.06% a year earlier. PCR rose to 70.44% from 51.48%.
+- GNPA was 3.57% and NNPA 1.08% (Sep-26; Screener standalone and presentation), improved from 3.97% / 1.97% a year earlier. PCR rose to 70.44% from 51.48%.
 - The presentation notes one FY2019-20 borrower moved from Stage 2 to NPA after an AP High Court order dated 2 Jul 2025.
 - Provisions are lumpy: Q1 FY27 expenses of ₹486 cr cut PAT to ₹339 cr.
 - CFO is structurally negative (FY26 -₹14,477 cr) as the loan book grows.
@@ -59,7 +59,7 @@ No Q2 FY27 earnings-call transcript was found on BSE for Aug–Nov 2026. Screene
 
 ## Valuation
 - P/E 17.9 and P/B 3.8. The P/B looks high against Screener's book value of ₹51 at a ₹127 price (about 2.5x) (inference: different basis).
-- A large premium to PSU power financiers PFC (3.2x) and REC (5.2x) from the earlier batch, because of its green-growth narrative and retail ownership.
+- A large premium to PSU power financiers PFC (P/E 3.2x, P/B 1.3x) and REC (P/E 5.2x, P/B 1.1x) from the earlier batch, because of its green-growth narrative and retail ownership.
 - Within this batch, IREDA trades below LTF (20.2x) on P/E.
 - The stock is 14% below its high but up 9.6% in three months.
 

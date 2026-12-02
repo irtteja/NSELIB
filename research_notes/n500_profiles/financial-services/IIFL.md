@@ -29,7 +29,7 @@ FY25 was hit by the RBI gold-loan embargo (Mar–Sep 2024) and a −₹583 cr ot
 ## Balance sheet & quality
 - **Leverage:** borrowings rose to ₹84,360 cr from ₹51,068 cr (Mar-25). Net worth is ₹15,432 cr, net gearing about 4.1x and CRAR 23.5% (consolidated).
 - **Capital raise:** the ₹6,414 cr raise would cut leverage materially and fund growth (inference).
-- **Cash flow:** CFO is negative (−₹13,976 cr in FY26) on book growth. Screener ROE was 5% in FY26 vs 18–20% in FY23–FY25; management says ROE is now 20.1%, above its 20% target.
+- **Cash flow:** CFO is negative (−₹13,976 cr in FY26) on book growth. Screener ROE was 13% in FY26 after 5% in FY25, vs 18–20% in FY22–FY24; management says ROE is now 20.1%, above its 20% target.
 - **Gold collateral:** gold NPAs and 1–30 DPD rose late in the quarter as gold prices fell. Management says losses are "minimal" because of the collateral but acknowledges NPAs "can spike" in a sharp gold fall.
 
 ## Q2 FY27 concall takeaways (call mid-Oct 2026; transcript filed 22 Oct, https://www.bseindia.com/xml-data/corpfiling/AttachLive/28303edf-8ba0-48e6-89b8-9294d83da25a.pdf)

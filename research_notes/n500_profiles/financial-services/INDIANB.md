@@ -14,7 +14,7 @@ Indian Bank is the seventh-largest public sector bank by deposits and advances (
 | Other income | 7,380 | 7,804 | 8,582 | 10,011 | 10,829 | 12,655 |
 | Net profit | 4,144 | 5,574 | 8,423 | 11,264 | 11,707 | 13,220 |
 | EPS (₹) | 33.26 | 44.74 | 62.51 | 83.61 | 86.89 | 98.13 |
-| GNPA % (Mar) | n/a | n/a | n/a | 3.09% | 1.98% | 1.61% (Sep-26) |
+| GNPA % (Mar) | n/a | n/a | 3.95% | 3.09% | 1.98% | 1.61% (Sep-26) |
 
 **Q2 FY27 vs Q2 FY26:** interest earned ₹19,149 cr vs ₹16,628 cr (+15%). Consolidated PAT ₹3,541 cr vs ₹3,109 cr (+14%). Standalone figures from the press release:
 - PAT ₹3,462 cr (+14.7%)

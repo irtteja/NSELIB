@@ -33,7 +33,7 @@ Ajanta makes specialty finished dosages. Its Q2 FY27 revenue split (management):
 - **Capex:** about ₹400 cr in FY27, of which about ₹150 cr is maintenance.
 
 ## Q2 FY27 concall takeaways (call 30 Oct 2026; transcript filed 4 Nov 2026)
-- **Guidance unchanged:** FY27 revenue growth in the high teens, gross margin about 78% and EBITDA margin about 27% (±100 bp). This implies H2 margins below H1's roughly 29% (inference from management's comments).
+- **Guidance unchanged:** FY27 revenue growth in the high teens, gross margin about 78% and EBITDA margin about 27% (±100 bp). Management said this implies lower H2 margins than H1 (adjusted H1 EBITDA margin 29%, reported 28%).
 - **US:** new competitors have entered limited-competition products, so growth will moderate. FY27 US guidance is now high single digits, raised from mid-single digits earlier in the year.
 - **Africa institutional:** management warned procurement is "unpredictable", and H1 levels are not expected to sustain in H2.
 - **India:** grew 17% vs the IPM's 13% (IQVIA MAT Sep-26). PCPM (revenue per medical rep per month) rose to ₹4.5 lakh from ₹3.7 lakh. Mid-teens growth is guided and could be "marginally better".
@@ -44,7 +44,7 @@ Ajanta makes specialty finished dosages. Its Q2 FY27 revenue split (management):
 - FIIs: 7.62% (vs 8.53%).
 - DIIs: 21.94% (vs 17.90%).
 - Public: 6.96% (vs 7.32%).
-- **Pledge:** a SAST disclosure (6 Nov) shows the Aayush Agrawal Trust (11.29% holder) with 9.79% of share capital encumbered. Pledges are being rolled (created and released for new loans), and frequent SAST pledge filings ran through Aug–Nov.
+- **Pledge:** a SAST disclosure (18 Nov) shows the Aayush Agrawal Trust (11.29% holder) with 9.79% of share capital encumbered after the 17 Nov pledge creation. Pledges are being rolled (created and released for new loans), and frequent SAST pledge filings ran through Aug–Nov.
 
 ## Valuation
 P/E is 33.2 and P/B 11.8. That is cheaper than batch peer Emcure (40.1x), which has lower margins and net debt, and richer than Natco (18.9x) and Caplin Point (22.4x). Screener's 10-year stock CAGR is 10% and its 5-year ROE 23%. A 5-year median P/E is not shown in the source. The stock is 10.8% below its 52-week high.

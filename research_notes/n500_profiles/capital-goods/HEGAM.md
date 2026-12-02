@@ -18,7 +18,7 @@ The Screener history (FY22 revenue ₹2,201 cr; FY26 ₹2,568 cr; FY26 PAT ₹34
 |---|---|---|---|---|
 | Revenue (continuing) | 176 | 430 | 329 | 726 |
 | EBITDA | 129 | 313 | 270 | 438 |
-| EBITDA margin | 73% (inference) | 57% | 82% (inference) | 50% |
+| EBITDA margin (on total income, as EBITDA includes other income) | 57% | 57% | 64% | 50% |
 | PAT (continuing) | 69 | 209 | 168 | 269 |
 
 - **Q2 FY27:** revenue +144% YoY and continuing PAT about +3x. Total income was ₹547 cr, so other income of about ₹117 cr is material (inference).

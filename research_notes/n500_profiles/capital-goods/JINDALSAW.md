@@ -21,7 +21,7 @@
 
 **Q2 FY27 vs Q2 FY26:**
 - Revenue was ₹4,472 cr against ₹4,234 cr (+6%).
-- Operating profit was ₹258 cr against ₹451 cr. OPM fell from 11% to 6%, and has dropped every quarter from 16% in Jun 2025.
+- Operating profit was ₹258 cr against ₹451 cr. OPM fell from 11% to 6%, and has fallen in each of the last three quarters (12% in Dec 2025, 10%, 9%, then 6%), from 16% in Jun 2025.
 - Net profit was ₹35 cr against ₹139 cr (−75%). Consolidated PBT was only ₹14 cr, and a ₹27 cr tax credit lifted PAT above PBT.
 - Standalone: gross revenue ₹3,881 cr (+14% YoY), EBITDA ₹265 cr (₹335 cr a year ago) and PAT ₹71 cr (₹80 cr).
 

@@ -19,7 +19,7 @@ H1 FY27 product mix of APE (business-news-today, 11 Oct 2026): ULIP ~41% (from 5
 | EPS (₹) | 0.11 | 0.96 | 1.19 | 1.23 | 1.33 | n/a |
 | Embedded value | n/a | n/a | 5,180 | 6,111 | 7,233 | 7,622 |
 
-Screener has no quarterly table for this company. APE, VNB and EV come from the Q2 FY27 presentation KPI table (₹ mn converted to crore).
+Screener's quarterly table (standalone, from Sep 2024) shows Q2 FY27 revenue ₹2,555 cr and PAT ₹43 cr vs ₹2,348 cr and ₹41 cr in Q2 FY26, but "sales" for an insurer is not a meaningful growth metric. APE, VNB and EV come from the Q2 FY27 presentation KPI table (₹ mn converted to crore).
 
 **H1 FY27 vs H1 FY26:**
 - APE: ₹1,250 cr vs ₹1,092 cr (+14.4%).

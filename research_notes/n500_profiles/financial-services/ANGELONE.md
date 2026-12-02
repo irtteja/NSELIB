@@ -26,7 +26,7 @@ The client base is close to 40 million. Retail equity market share (option-premi
 ## Balance sheet & quality
 - **Leverage:** borrowings were ₹7,632 cr (Sep-26) against net worth of about ₹6,667 cr, roughly 1.1x debt/equity (inference). Debt funds the client funding book: the average book was ₹7,450 cr (+40% YoY) and the closing book ₹8,210 cr. Management says 82% of the book is under 30 days old and delinquencies are "negligible".
 - **Cash flow:** CFO was negative in FY24–FY26 (FY26 −₹4,142 cr) because MTF lending runs through working capital, so cash conversion is not meaningful for this model.
-- **Returns:** ROCE fell to 26% in FY26 from 44% in FY24. Screener's latest ROE is 15.6%, against a 3-year average of 25%. Working-capital days are deeply negative (−592), reflecting client float.
+- **Returns:** ROCE fell to 15% in FY26 from 39% in FY24 (44% in FY23). Screener's latest ROE is 15.6%, against a 3-year average of 25%. Working-capital days are deeply negative (−592), reflecting client float.
 - **Other income:** negligible (₹19 cr TTM).
 - **Dividends:** the payout is high. A second interim dividend of ₹1.4/share was declared in Oct-26.
 
@@ -40,7 +40,7 @@ The client base is close to 40 million. Retail equity market share (option-premi
 ## Ownership (Sep 2026 vs Sep 2025)
 - Promoters: 28.55% (vs 28.92%). The holding was 35.6% until Mar-25, with a large sell-down in Jun-25.
 - FIIs: 12.51% (vs 13.11%).
-- DIIs: 19.59% (vs 14.87%), rising steadily.
+- DIIs: 19.59% (vs 14.87%), up sharply YoY (20.34% in Jun-26).
 - Public: 39.35%.
 - No pledge is shown on Screener.
 
@@ -48,7 +48,7 @@ The client base is close to 40 million. Retail equity market share (option-premi
 P/E 29.8 and P/B 6.7 sit against a 5-year ROE of about 29%. Screener shows no median P/E. In this batch, it is in line with Nuvama (P/E 29.9, P/B 18.1) and well below CDSL (P/E 60.3). Its earnings are more cyclical than either's (inference).
 
 ## Recent filings & events (Aug–Nov 2026)
-- Aug–Nov: monthly business updates (4 Aug, 4 Sep, 6 Oct, 4 Nov).
+- Aug–Nov: monthly business updates (5 Aug, 4 Sep, 6 Oct, 4 Nov).
 - 4 Sep: a SAST Reg 29(2) disclosure (shareholding change by a significant holder).
 - 15 Oct: Q2 results, press release, investor presentation and second interim dividend (record date 22 Oct).
 - 16 Oct: earnings call (audio filed the same day, transcript 21 Oct).
