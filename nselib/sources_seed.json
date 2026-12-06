@@ -1165,8 +1165,7 @@
 "kind": "archive",
 "pages": [
 "/invest/investors-regulatory-actions",
-"/regulations/exchange-market-surveillance-regulatory-actions",
-"/regulations/member-sebi-debarred-entities"
+"/regulations/exchange-market-surveillance-regulatory-actions"
 ],
 "target": "/content/press/prs_ra_sebi.xls"
 },
