@@ -893,6 +893,13 @@
 ],
 "target": "/content/debt/Redmn_Def_Web.csv"
 },
+"archive:/content/equities/Annualreport_FormB.zip": {
+"kind": "archive",
+"pages": [
+"/regulations/listing-compliance"
+],
+"target": "/content/equities/Annualreport_FormB.zip"
+},
 "archive:/content/equities/Axis_{date}.zip": {
 "kind": "archive",
 "pages": [
@@ -1019,6 +1026,13 @@
 ],
 "target": "/content/equities/symbolchange.csv"
 },
+"archive:/content/equities/top100_common_filing.xls": {
+"kind": "archive",
+"pages": [
+"/regulations/listing-compliance"
+],
+"target": "/content/equities/top100_common_filing.xls"
+},
 "archive:/content/fo/NSE_FO_SosScheme.csv": {
 "kind": "archive",
 "pages": [
@@ -1050,14 +1064,16 @@
 "archive:/content/press/prs_ra_archives.xls": {
 "kind": "archive",
 "pages": [
-"/invest/investors-regulatory-actions"
+"/invest/investors-regulatory-actions",
+"/regulations/exchange-market-surveillance-regulatory-actions"
 ],
 "target": "/content/press/prs_ra_archives.xls"
 },
 "archive:/content/press/prs_ra_sebi.xls": {
 "kind": "archive",
 "pages": [
-"/invest/investors-regulatory-actions"
+"/invest/investors-regulatory-actions",
+"/regulations/exchange-market-surveillance-regulatory-actions"
 ],
 "target": "/content/press/prs_ra_sebi.xls"
 },
