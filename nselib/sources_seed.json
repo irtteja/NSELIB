@@ -695,182 +695,75 @@
 }
 },
 "sources": {
-"api:NextApi/apiClient#getGiftNifty": {
+"api:NextApi/apiClient/cmPreOpenApi#getPreOpenCategory": {
 "kind": "api",
 "pages": [
-"/",
-"/historical-data/egr",
-"/index-tracker/NIFTY%2050",
-"/market-data/block-deal-watch"
+"/market-data/pre-open-market-cm-and-emerge-market"
 ],
-"target": "NextApi/apiClient?functionName=getGiftNifty"
+"target": "NextApi/apiClient/cmPreOpenApi?functionName=getPreOpenCategory"
 },
-"api:NextApi/apiClient#getIndexData": {
+"api:NextApi/apiClient/cmPreOpenApi#getPreOpenData": {
 "kind": "api",
 "pages": [
-"/",
-"/historical-data/egr",
-"/index-tracker/NIFTY%2050",
-"/market-data/block-deal-watch"
+"/market-data/pre-open-market-cm-and-emerge-market"
 ],
-"target": "NextApi/apiClient?functionName=getIndexData&&type=All"
+"target": "NextApi/apiClient/cmPreOpenApi?functionName=getPreOpenData&category={category}&symbol="
 },
-"api:NextApi/apiClient#getListingData": {
+"api:NextApi/apiClient/cmPreOpenApi#getPreOpenDeafultGraph": {
 "kind": "api",
 "pages": [
-"/",
-"/historical-data/egr",
-"/index-tracker/NIFTY%2050",
-"/market-data/block-deal-watch"
+"/market-data/pre-open-market-cm-and-emerge-market"
 ],
-"target": "NextApi/apiClient?functionName=getListingData"
+"target": "NextApi/apiClient/cmPreOpenApi?functionName=getPreOpenDeafultGraph&indentifier={indentifier}"
 },
-"api:NextApi/apiClient#getMarketTurnoverSummary": {
+"api:NextApi/apiClient/cmPreOpenApi#getPreOpenGraph": {
 "kind": "api",
 "pages": [
-"/",
-"/historical-data/egr",
-"/index-tracker/NIFTY%2050",
-"/market-data/block-deal-watch"
+"/market-data/pre-open-market-cm-and-emerge-market"
 ],
-"target": "NextApi/apiClient?functionName=getMarketTurnoverSummary"
+"target": "NextApi/apiClient/cmPreOpenApi?functionName=getPreOpenGraph&indentifier={indentifier}"
 },
-"api:NextApi/apiClient/egrApi#getEGRPreOpenData": {
+"api:NextApi/apiClient/cmPreOpenApi#getPreOpenGraphFNO": {
 "kind": "api",
 "pages": [
-"/market-data/pre-open-market-egr"
+"/market-data/pre-open-market-cm-and-emerge-market"
 ],
-"target": "NextApi/apiClient/egrApi?functionName=getEGRPreOpenData"
+"target": "NextApi/apiClient/cmPreOpenApi?functionName=getPreOpenGraphFNO&indentifier={indentifier}"
+},
+"api:NextApi/apiClient/egrApi#getEGRNMData": {
+"kind": "api",
+"pages": [
+"/market-data/egr"
+],
+"target": "NextApi/apiClient/egrApi?functionName=getEGRNMData&symbol={symbol}"
+},
+"api:NextApi/apiClient/egrApi#getEGRNMData${c?": {
+"kind": "api",
+"pages": [
+"/market-data/egr"
+],
+"target": "NextApi/apiClient/egrApi?functionName=getEGRNMData${c?"
 },
 "api:NextApi/apiClient/egrApi#getEGRSymbolData": {
 "kind": "api",
 "pages": [
-"/market-data/pre-open-market-egr"
+"/market-data/egr"
 ],
 "target": "NextApi/apiClient/egrApi?functionName=getEGRSymbolData"
 },
-"api:NextApi/apiClient/egrApi#getEgrPreOpenGraphData": {
+"api:NextApi/apiClient/egrApi#getEgrNormalMktGraphData": {
 "kind": "api",
 "pages": [
-"/market-data/pre-open-market-egr"
+"/market-data/egr"
 ],
-"target": "NextApi/apiClient/egrApi?functionName=getEgrPreOpenGraphData&symbol={symbol}&type=W&token=1"
-},
-"api:NextApi/apiClient/historicalGraph#getIndexChart": {
-"kind": "api",
-"pages": [
-"/index-tracker/NIFTY%2050"
-],
-"target": "NextApi/apiClient/historicalGraph?functionName=getIndexChart&&index={index}&flag={flag}"
-},
-"api:NextApi/apiClient/homeApi#getCMSHeaderListingTop": {
-"kind": "api",
-"pages": [
-"/",
-"/historical-data/egr",
-"/index-tracker/NIFTY%2050",
-"/market-data/block-deal-watch"
-],
-"target": "NextApi/apiClient/homeApi?functionName=getCMSHeaderListingTop"
-},
-"api:NextApi/apiClient/indexTrackerApi#getAdvanceDecline": {
-"kind": "api",
-"pages": [
-"/index-tracker/NIFTY%2050"
-],
-"target": "NextApi/apiClient/indexTrackerApi?functionName=getAdvanceDecline&&index={index}"
-},
-"api:NextApi/apiClient/indexTrackerApi#getAllIndices": {
-"kind": "api",
-"pages": [
-"/index-tracker/NIFTY%2050"
-],
-"target": "NextApi/apiClient/indexTrackerApi?functionName=getAllIndices"
-},
-"api:NextApi/apiClient/indexTrackerApi#getAllIndicesSymbols": {
-"kind": "api",
-"pages": [
-"/index-tracker/NIFTY%2050"
-],
-"target": "NextApi/apiClient/indexTrackerApi?functionName=getAllIndicesSymbols&&index={index}"
-},
-"api:NextApi/apiClient/indexTrackerApi#getCasBtnStatus": {
-"kind": "api",
-"pages": [
-"/index-tracker/NIFTY%2050"
-],
-"target": "NextApi/apiClient/indexTrackerApi?functionName=getCasBtnStatus"
-},
-"api:NextApi/apiClient/indexTrackerApi#getIndexChart": {
-"kind": "api",
-"pages": [
-"/index-tracker/NIFTY%2050"
-],
-"target": "NextApi/apiClient/indexTrackerApi?functionName=getIndexChart&&index=${e?e.toUpperCase():"
-},
-"api:NextApi/apiClient/indexTrackerApi#getIndexData": {
-"kind": "api",
-"pages": [
-"/index-tracker/NIFTY%2050"
-],
-"target": "NextApi/apiClient/indexTrackerApi?functionName=getIndexData&&index={index}"
-},
-"api:NextApi/apiClient/indexTrackerApi#getIndicesReturn": {
-"kind": "api",
-"pages": [
-"/index-tracker/NIFTY%2050"
-],
-"target": "NextApi/apiClient/indexTrackerApi?functionName=getIndicesReturn&&index={index}"
-},
-"api:NextApi/apiStatic#getNavbarData": {
-"kind": "api",
-"pages": [
-"/",
-"/historical-data/egr",
-"/index-tracker/NIFTY%2050",
-"/market-data/block-deal-watch"
-],
-"target": "NextApi/apiStatic?functionName=getNavbarData&refkey=footer"
+"target": "NextApi/apiClient/egrApi?functionName=getEgrNormalMktGraphData&symbol={symbol}&type=W&token=1"
 },
 "api:NextApi/apiStatic#getNotesData": {
 "kind": "api",
 "pages": [
-"/",
-"/historical-data/egr",
-"/index-tracker/NIFTY%2050",
-"/market-data/block-deal-watch"
+"/market-data/pre-open-market-cm-and-emerge-market"
 ],
 "target": "NextApi/apiStatic?functionName=getNotesData&url=/home-footer-quick-link"
-},
-"api:NextApi/cmsHandler#getNotificationList": {
-"kind": "api",
-"pages": [
-"/",
-"/historical-data/egr",
-"/index-tracker/NIFTY%2050",
-"/market-data/block-deal-watch"
-],
-"target": "NextApi/cmsHandler?functionName=getNotificationList"
-},
-"api:NextApi/dynamicApi#getCurrentTime": {
-"kind": "api",
-"pages": [
-"/",
-"/historical-data/egr",
-"/index-tracker/NIFTY%2050",
-"/market-data/block-deal-watch"
-],
-"target": "NextApi/dynamicApi?functionName=getCurrentTime"
-},
-"api:NextApi/globalSearch/{}": {
-"kind": "api",
-"pages": [
-"/",
-"/historical-data/egr",
-"/index-tracker/NIFTY%2050",
-"/market-data/block-deal-watch"
-],
-"target": "NextApi/globalSearch/{}?symbol=${encodeURIComponent(e?.toLowerCase()||"
 },
 "archive:/content/RSS/Shareholding_sdd.xml": {
 "kind": "archive",
@@ -1064,14 +957,24 @@
 "archive:/content/press/prs_ra_archives.xls": {
 "kind": "archive",
 "pages": [
-"/invest/investors-regulatory-actions"
+"/invest/investors-regulatory-actions",
+"/regulations/exchange-market-surveillance-regulatory-actions"
 ],
 "target": "/content/press/prs_ra_archives.xls"
+},
+"archive:/content/press/prs_ra_others.xls": {
+"kind": "archive",
+"pages": [
+"/regulations/member-sebi-debarred-entities"
+],
+"target": "/content/press/prs_ra_others.xls"
 },
 "archive:/content/press/prs_ra_sebi.xls": {
 "kind": "archive",
 "pages": [
-"/invest/investors-regulatory-actions"
+"/invest/investors-regulatory-actions",
+"/regulations/exchange-market-surveillance-regulatory-actions",
+"/regulations/member-sebi-debarred-entities"
 ],
 "target": "/content/press/prs_ra_sebi.xls"
 },
